@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-13T00:48:08.025Z",
+  "snapshot_date": "2026-12-13",
+  "reports": [
+    {
+      "slug": "cyberjobs-2026-2027-cybersecurity-salary-benchmark",
+      "title": "2026-2027 Cybersecurity Salary Benchmark Report",
+      "subtitle": "Employer-stated annual base salaries across 3,778 live cybersecurity roles, 10 security domains, 8 seniority tiers, and 759 direct hiring boards.",
+      "pdf": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/pdfs/cyberjobs-2026-2027-cybersecurity-salary-benchmark.pdf",
+      "pdf_bytes": 543589,
+      "csv": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/csv/01-cybersecurity-salary-benchmark-2026-2027.csv",
+      "primary_url": "https://cyberjobs.cc/pay?utm_source=open-data&utm_medium=pdf&utm_campaign=salary-benchmark-2026-2027"
+    },
+    {
+      "slug": "cyberjobs-2026-2027-certification-roi-pay-premium-index",
+      "title": "2026-2027 Cybersecurity Certification ROI & Pay Premium Index",
+      "subtitle": "Empirical employer demand, stated salary bands, and exam-cost payback analysis across 14 industry certifications and 12 high-value technical frameworks.",
+      "pdf": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/pdfs/cyberjobs-2026-2027-certification-roi-pay-premium-index.pdf",
+      "pdf_bytes": 558412,
+      "csv": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/csv/02-cybersecurity-certification-roi-2026-2027.csv",
+      "primary_url": "https://cyberjobs.cc/research/what-raises-cybersecurity-pay?utm_source=open-data&utm_medium=pdf&utm_campaign=cert-roi-2026-2027"
+    },
+    {
+      "slug": "cyberjobs-2026-2027-remote-cybersecurity-hiring-pay-gap",
+      "title": "2026-2027 Remote vs. On-Site Cybersecurity Hiring & Pay Gap Dataset",
+      "subtitle": "Analysis of 1,478 remote vs. 2,300 on-site and hybrid cybersecurity openings across 25 countries, 10 specialties, and top remote-first hiring employers.",
+      "pdf": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/pdfs/cyberjobs-2026-2027-remote-cybersecurity-hiring-pay-gap.pdf",
+      "pdf_bytes": 504024,
+      "csv": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/csv/03-remote-vs-onsite-cybersecurity-by-country-2026-2027.csv",
+      "primary_url": "https://cyberjobs.cc/research/remote-and-on-site-cybersecurity-jobs?utm_source=open-data&utm_medium=pdf&utm_campaign=remote-hiring-2026-2027"
+    },
+    {
+      "slug": "cyberjobs-2026-2027-soc-ir-threat-intel-hiring-demand",
+      "title": "2026-2027 SOC, Incident Response & Threat Intelligence Hiring Demand Report",
+      "subtitle": "Live market benchmark covering 598 open defensive security roles across Security Operations (499) and Threat Intelligence (99), including SIEM/SOAR demand and top MSSP/MDR employers.",
+      "pdf": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/pdfs/cyberjobs-2026-2027-soc-ir-threat-intel-hiring-demand.pdf",
+      "pdf_bytes": 482469,
+      "csv": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/csv/04-soc-ir-threat-intel-employers-2026-2027.csv",
+      "primary_url": "https://cyberjobs.cc/research/security-operations-job-market?utm_source=open-data&utm_medium=pdf&utm_campaign=soc-ir-demand-2026-2027"
+    },
+    {
+      "slug": "cyberjobs-2026-2027-cloud-appsec-offensive-compensation",
+      "title": "2026-2027 Cloud Security, AppSec & Offensive Security Compensation Index",
+      "subtitle": "Comparative compensation and hiring demand across 778 technical engineering roles in Application Security (382), Offensive Security (254), and Cloud Security (142).",
+      "pdf": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/pdfs/cyberjobs-2026-2027-cloud-appsec-offensive-compensation.pdf",
+      "pdf_bytes": 478468,
+      "csv": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/csv/05-cloud-appsec-offensive-employers-2026-2027.csv",
+      "primary_url": "https://cyberjobs.cc/research/application-security-job-market?utm_source=open-data&utm_medium=pdf&utm_campaign=cloud-appsec-offsec-2026-2027"
+    },
+    {
+      "slug": "cyberjobs-2026-2027-grc-iam-security-leadership-dataset",
+      "title": "2026-2027 GRC, IAM & Security Leadership (CISO / Director) Pay & Demand Dataset",
+      "subtitle": "Compensation and compliance framework demand across 1,051 active roles in GRC (461), Security Leadership (410), and Identity & Access Management (180).",
+      "pdf": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/pdfs/cyberjobs-2026-2027-grc-iam-security-leadership-dataset.pdf",
+      "pdf_bytes": 487715,
+      "csv": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/csv/06-grc-iam-leadership-employers-2026-2027.csv",
+      "primary_url": "https://cyberjobs.cc/research/governance-risk-compliance-job-market?utm_source=open-data&utm_medium=pdf&utm_campaign=grc-iam-leadership-2026-2027"
+    },
+    {
+      "slug": "cyberjobs-2026-2027-employer-hiring-scorecard-transparency",
+      "title": "2026-2027 Global Cybersecurity Employer Hiring Scorecard & Transparency Index",
+      "subtitle": "Ranking of the top 40 verified cybersecurity hiring organizations by live open volume, remote eligibility, salary disclosure rate, and median stated base pay.",
+      "pdf": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/pdfs/cyberjobs-2026-2027-employer-hiring-scorecard-transparency.pdf",
+      "pdf_bytes": 495620,
+      "csv": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/csv/07-global-cybersecurity-employer-scorecard-2026-2027.csv",
+      "primary_url": "https://cyberjobs.cc/research/cybersecurity-employer-scorecard?utm_source=open-data&utm_medium=pdf&utm_campaign=employer-scorecard-2026-2027"
+    },
+    {
+      "slug": "cyberjobs-2026-2027-entry-level-ai-security-hiring-benchmark",
+      "title": "2026-2027 Entry-Level, Career-Switcher & AI Security Hiring Demand Benchmark",
+      "subtitle": "Side-by-side empirical analysis of cybersecurity's two fastest-searched talent segments: early-career entry points ($103.5K median) vs. AI and frontier lab security roles ($220.5K median).",
+      "pdf": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/pdfs/cyberjobs-2026-2027-entry-level-ai-security-hiring-benchmark.pdf",
+      "pdf_bytes": 442804,
+      "csv": "/private/tmp/founden-6b1de60c771fe1d6f57ec2fb/cyberjobs-datasets/csv/08-entry-level-and-ai-security-roles-2026-2027.csv",
+      "primary_url": "https://cyberjobs.cc/research/cybersecurity-jobs-without-experience?utm_source=open-data&utm_medium=pdf&utm_campaign=entry-ai-security-2026-2027"
+    }
+  ]
+}
