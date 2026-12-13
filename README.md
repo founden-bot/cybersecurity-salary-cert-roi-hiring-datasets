@@ -1,2 +1,40 @@
-# cybersecurity-salary-cert-roi-hiring-datasets
-2026-2027 open cybersecurity salary benchmarks, certification ROI &amp; pay premiums, and live employer hiring datasets by CyberJobs.cc (CC-BY-4.0).
+# 2026-2027 Cybersecurity Salary, Certification ROI & Hiring Demand Open Datasets
+
+Published by **[CyberJobs.cc](https://cyberjobs.cc/?utm_source=github&utm_medium=open-data&utm_campaign=benchmarks-2026-2027)** (December 13, 2026 snapshot, CC-BY-4.0).
+
+Live empirical benchmarks computed directly from **3,778 open cybersecurity roles** across **759 direct employer hiring boards** (1,561 roles with employer-stated annual base compensation in USD; 3,775 full role descriptions parsed; 7,117 registered security professionals on CyberJobs.cc).
+
+## Key Findings (December 2026 Snapshot)
+
+- **Market-wide stated annual base salary (USD):** Median **$192,000** | P25 **$152,500** | P75 **$230,100** | P90 **$275,000** (top stated base: $675,000).
+- **Remote share & pay:** **1,478 remote roles (39.1%)** with a median base of **$187,500** vs. **$195,000** for on-site/hybrid roles.
+- **Most demanded certifications:** CISSP (20.7% of all postings, $171,800 median), GIAC/SANS (11.4%, $172,500), CISM (9.1%, $170,000), OSCP (7.3%, $175,750), CompTIA Security+ (6.3%, $138,600), CISA (6.2%, $162,500), CCSP (5.0%, $181,555), AWS Security Specialty (3.1%, $185,000).
+- **Highest-paying technical specializations:** AI / Frontier Lab Security ($220,475 median across 381 roles), Kubernetes / Container Security ($206,250, +$14,250 vs. market), Zero Trust Architecture ($203,500), and FedRAMP ($202,988).
+
+## 8 House-Styled 2026-2027 Benchmark Reports (PDF) & Companion CSV Datasets
+
+| # | Report Title | PDF Download (v2026.12) | Companion CSV | Live Interactive Page |
+|---|---|---|---|---|
+| 01 | **2026-2027 Cybersecurity Salary Benchmark Report** | [Download PDF](https://github.com/founden-bot/cybersecurity-salary-cert-roi-hiring-datasets/releases/download/v2026.12/cyberjobs-2026-2027-cybersecurity-salary-benchmark.pdf) | [CSV](data/01-cybersecurity-salary-benchmark-2026-2027.csv) | [CyberJobs.cc](https://cyberjobs.cc/pay) |
+| 02 | **2026-2027 Cybersecurity Certification ROI & Pay Premium Index** | [Download PDF](https://github.com/founden-bot/cybersecurity-salary-cert-roi-hiring-datasets/releases/download/v2026.12/cyberjobs-2026-2027-certification-roi-pay-premium-index.pdf) | [CSV](data/02-cybersecurity-certification-roi-2026-2027.csv) | [CyberJobs.cc](https://cyberjobs.cc/research/what-raises-cybersecurity-pay) |
+| 03 | **2026-2027 Remote vs. On-Site Cybersecurity Hiring & Pay Gap Dataset** | [Download PDF](https://github.com/founden-bot/cybersecurity-salary-cert-roi-hiring-datasets/releases/download/v2026.12/cyberjobs-2026-2027-remote-cybersecurity-hiring-pay-gap.pdf) | [CSV](data/03-remote-vs-onsite-cybersecurity-by-country-2026-2027.csv) | [CyberJobs.cc](https://cyberjobs.cc/research/remote-and-on-site-cybersecurity-jobs) |
+| 04 | **2026-2027 SOC, Incident Response & Threat Intelligence Hiring Demand Report** | [Download PDF](https://github.com/founden-bot/cybersecurity-salary-cert-roi-hiring-datasets/releases/download/v2026.12/cyberjobs-2026-2027-soc-ir-threat-intel-hiring-demand.pdf) | [CSV](data/04-soc-ir-threat-intel-employers-2026-2027.csv) | [CyberJobs.cc](https://cyberjobs.cc/research/security-operations-job-market) |
+| 05 | **2026-2027 Cloud Security, AppSec & Offensive Security Compensation Index** | [Download PDF](https://github.com/founden-bot/cybersecurity-salary-cert-roi-hiring-datasets/releases/download/v2026.12/cyberjobs-2026-2027-cloud-appsec-offensive-compensation.pdf) | [CSV](data/05-cloud-appsec-offensive-employers-2026-2027.csv) | [CyberJobs.cc](https://cyberjobs.cc/research/application-security-job-market) |
+| 06 | **2026-2027 GRC, IAM & Security Leadership (CISO / Director) Pay & Demand Dataset** | [Download PDF](https://github.com/founden-bot/cybersecurity-salary-cert-roi-hiring-datasets/releases/download/v2026.12/cyberjobs-2026-2027-grc-iam-security-leadership-dataset.pdf) | [CSV](data/06-grc-iam-leadership-employers-2026-2027.csv) | [CyberJobs.cc](https://cyberjobs.cc/research/governance-risk-compliance-job-market) |
+| 07 | **2026-2027 Global Cybersecurity Employer Hiring Scorecard & Transparency Index** | [Download PDF](https://github.com/founden-bot/cybersecurity-salary-cert-roi-hiring-datasets/releases/download/v2026.12/cyberjobs-2026-2027-employer-hiring-scorecard-transparency.pdf) | [CSV](data/07-global-cybersecurity-employer-scorecard-2026-2027.csv) | [CyberJobs.cc](https://cyberjobs.cc/research/cybersecurity-employer-scorecard) |
+| 08 | **2026-2027 Entry-Level, Career-Switcher & AI Security Hiring Demand Benchmark** | [Download PDF](https://github.com/founden-bot/cybersecurity-salary-cert-roi-hiring-datasets/releases/download/v2026.12/cyberjobs-2026-2027-entry-level-ai-security-hiring-benchmark.pdf) | [CSV](data/08-entry-level-and-ai-security-roles-2026-2027.csv) | [CyberJobs.cc](https://cyberjobs.cc/research/cybersecurity-jobs-without-experience) |
+
+Plus the complete anonymized 3,778-role market snapshot: [`data/00-cyberjobs-open-roles-snapshot-2026-12-13.csv`](data/00-cyberjobs-open-roles-snapshot-2026-12-13.csv).
+
+## Interactive Web Index & Live Tools
+
+- **Open-Data Portal (GitHub Pages):** https://founden-bot.github.io/cybersecurity-salary-cert-roi-hiring-datasets/
+- **Live Cybersecurity Salary Explorer:** https://cyberjobs.cc/pay
+- **All 64 Daily-Updated Security Labor Research Studies:** https://cyberjobs.cc/research
+- **Browse 3,778 Live Direct-ATS Cybersecurity Roles:** https://cyberjobs.cc/
+- **759 Active Cybersecurity Employers:** https://cyberjobs.cc/companies
+
+## License & Attribution
+
+Released under **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. Cite as:
+> CyberJobs.cc Research (2026). *2026-2027 Cybersecurity Salary, Certification ROI & Hiring Demand Open Datasets (v2026.12)*. Available at https://cyberjobs.cc/pay.
