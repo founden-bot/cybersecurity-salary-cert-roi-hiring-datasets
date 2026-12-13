@@ -1,0 +1,201 @@
+segment,employer,title,specialty,remote,location,annual_pay_min_usd,annual_pay_midpoint_usd,annual_pay_max_usd
+AI Security,Anthropic,"Research Engineer, Cybersecurity RL",Application Security (AppSec),false,"San Francisco, CA | New York City, NY",500000,675000,850000
+AI Security,Openai,Security Incident Response Team Manager,Security Leadership (CISO / Director),false,San Francisco,401000,455500,510000
+AI Security,Openai,Threat Detection and Response Engineering Manager,Security Leadership (CISO / Director),false,San Francisco,401000,455500,510000
+AI Security,Openai,"Principal Security Engineer, Infrastructure Security",Security Engineering,true,US - Remote,401000,455500,510000
+AI Security,Openai,"Principal Software Engineer, Infrastructure Security",Security Engineering,true,US - Remote,401000,455500,510000
+AI Security,Anthropic,"Staff+ Software Engineer, Cybersecurity Products",Security Engineering,false,"San Francisco, CA",405000,445000,485000
+AI Security,Anthropic,Staff+ Software Security Engineer,Security Engineering,false,"San Francisco, CA | New York City, NY | Seattle, WA",405000,445000,485000
+AI Security,Openai,"Researcher, Frontier Cybersecurity Risks",Security Engineering,false,San Francisco,380000,440000,500000
+AI Security,Openai,"Technical Product Manager, GRC Systems","Governance, Risk & Compliance (GRC)",false,San Francisco,401000,423000,445000
+AI Security,Anthropic,"Security Software Engineer, Claude Code",Security Engineering,false,"San Francisco, CA | New York City, NY",320000,402500,485000
+AI Security,Anthropic,"Staff + Software Security Engineer, Labs",Security Engineering,false,"San Francisco, CA | New York City, NY | Seattle, WA",320000,402500,485000
+AI Security,Anthropic,Staff+ Application Security Engineer,Application Security (AppSec),false,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",320000,402500,485000
+AI Security,Anthropic,"Staff + Software Security Engineer, Secure Frameworks",Security Engineering,false,"San Francisco, CA | New York City, NY | Seattle, WA",320000,402500,485000
+AI Security,Anthropic,"Technical Program Manager, Agent Safety & Security","Governance, Risk & Compliance (GRC)",false,"San Francisco, CA | New York City, NY",365000,400000,435000
+AI Security,Openai,"Security Engineer, Host Assurance","Governance, Risk & Compliance (GRC)",false,San Francisco,347000,396000,445000
+AI Security,Openai,"Enterprise Security Engineer, Vulnerability Management",Security Engineering,false,San Francisco,347000,396000,445000
+AI Security,Openai,"Software Engineer, HSM Infrastructure Security, Consumer Devices",Security Engineering,false,Seattle,347000,396000,445000
+AI Security,Anthropic,"Security Software Engineer, Detection & Response Platform",Security Engineering,false,"New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC",320000,362500,405000
+AI Security,Anthropic,"Red Team Engineer, Safeguards",Offensive Security & Pentesting,false,"San Francisco, CA | New York City, NY",320000,362500,405000
+AI Security,Anthropic,"Offensive Hardware Security Engineer, Platform Security",Offensive Security & Pentesting,false,"New York City, NY; San Francisco, CA; Seattle, WA",320000,362500,405000
+AI Security,Anthropic,"Staff+ Software Engineer, GRC Platform",Security Engineering,false,"San Francisco, CA | New York City, NY | Seattle, WA",320000,362500,405000
+AI Security,Anthropic,Autonomous Systems Security Engineer,Security Engineering,false,"Remote-Friendly (Travel Required) | San Francisco, CA",320000,362500,405000
+AI Security,Anthropic,Security Data Engineer,Security Engineering,false,"Remote-Friendly (Travel Required) | San Francisco, CA",320000,362500,405000
+AI Security,Anthropic,Staff / Senior Data Center Security Engineer,Security Engineering,false,"Remote-Friendly (Travel Required) | San Francisco, CA",320000,362500,405000
+AI Security,Anthropic,"Staff Security Engineer, Risk Engineering","Governance, Risk & Compliance (GRC)",false,"San Francisco, CA | New York City, NY | Seattle, WA",320000,362500,405000
+AI Security,Anthropic,"Security Engineer, Corporate Security",Security Engineering,false,"San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",320000,362500,405000
+AI Security,Anthropic,"Security Engineer / Research Engineer, RL Security",Security Engineering,false,"San Francisco, CA | New York City, NY | Seattle, WA",320000,362500,405000
+AI Security,Openai,"Security Engineer, Application Security",Application Security (AppSec),false,San Francisco,266000,355500,445000
+AI Security,Openai,Forward Deployed Security Engineer,Security Engineering,false,"Washington, DC",266000,355500,445000
+AI Security,Openai,"Software Engineer, Infrastructure Security",Security Engineering,true,US - Remote,266000,355500,445000
+AI Security,Anthropic,"Security Engineer, Detection & Response",Security Operations (SOC / IR),false,"San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC",300000,352500,405000
+AI Security,Openai,"Product Engineer, Cyber",Security Engineering,false,San Francisco,255000,350000,445000
+AI Security,Okta,"Security Software Architect, AI",Security Architecture,false,"San Francisco, CA, United States",279000,331450,383900
+AI Security,Anthropic,"Technical Program Manager, Security","Governance, Risk & Compliance (GRC)",false,"San Francisco, CA | New York City, NY | Seattle, WA",290000,327500,365000
+AI Security,Anthropic,Incident Response Manager - Product & Engineering,Security Leadership (CISO / Director),false,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA",290000,327500,365000
+AI Security,Databricks,Principal Security Field Engineer,Security Architecture,true,Remote - California,270300,321000,371700
+AI Security,Openai,"Applied AI Architect, Cyber",Security Architecture,false,San Francisco,295000,320000,345000
+AI Security,Lila Sciences,"Member of Technical Staff, AI Security",Security Engineering,false,"Cambridge, MA USA",252000,313000,374000
+AI Security,Anthropic,"Security Engineer, Offensive Security",Offensive Security & Pentesting,false,"Remote-Friendly, United States; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",300000,310000,320000
+AI Security,Fluidstack,"Security Architect, AI Infrastructure",Security Architecture,false,"San Francisco, CA",275000,309500,344000
+AI Security,Openai,"Software Engineer, Security Observability",Security Engineering,false,San Francisco,293000,309000,325000
+AI Security,Openai,"Systems Software Engineer, Security, First Party Hardware",Security Engineering,false,San Francisco,230000,307500,385000
+AI Security,Anthropic,"Security Risk & Compliance, Data Centers & Compute","Governance, Risk & Compliance (GRC)",false,"San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",270000,307500,345000
+AI Security,Anthropic,"Controls Specialist, Security GRC","Governance, Risk & Compliance (GRC)",false,"San Francisco, CA | New York City, NY | Seattle, WA",270000,307500,345000
+AI Security,Anthropic,"Security Risk & Compliance, SOX IT","Governance, Risk & Compliance (GRC)",false,"San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",270000,307500,345000
+AI Security,Notion,"Software Engineer, AI Product Security",Application Security (AppSec),false,"San Francisco, California",270000,305000,340000
+AI Security,Openai,"Software Security Architect, Operating Systems | Consumer Devices",Security Architecture,false,San Francisco,268000,305000,342000
+AI Security,Anthropic,"Security Risk & Compliance, Agent Security","Governance, Risk & Compliance (GRC)",false,"San Francisco, CA | New York City, NY",255000,300000,345000
+AI Security,Okta,"Principal Security Software Engineer, AI",Security Engineering,false,"San Francisco, CA, United States",238000,282000,326000
+AI Security,Openai,"Software Engineer, Privacy Engineering",Security Engineering,false,San Francisco,230000,277500,325000
+AI Security,Openai,"Software Engineer, Cyber Safeguards",Security Engineering,false,San Francisco,230000,277500,325000
+AI Security,Reddit,"Staff Machine Learning Engineer, AI Security",Security Engineering,true,Remote - United States,230000,276000,322000
+AI Security,Databricks,Senior Staff Software Engineer - IAM,Identity & Access Management (IAM),false,"Mountain View, California",232000,272500,313000
+AI Security,Databricks,Sr. Staff Product Security Engineer,Application Security (AppSec),false,United States,228600,271425,314250
+AI Security,Databricks,Sr. Staff Security Software Engineer - Agentic Security Engineering,Security Engineering,true,Remote - California,228600,271425,314250
+AI Security,Palo Alto Networks,"Senior Consulting Director, AI Security, Proactive Services (Unit 42)",Security Leadership (CISO / Director),true,"Santa Clara, United States of America",247500,268125,288750
+AI Security,Openai,"Developer Experience Engineer, Cyber",Security Architecture,false,San Francisco,198000,266500,335000
+AI Security,Databricks,Senior Staff Software Engineer - Security Infrastructure,Security Engineering,false,"Mountain View, California",228400,265975,303550
+AI Security,Coreweave,"Director, Product Security",Security Leadership (CISO / Director),false,"Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",227000,265000,303000
+AI Security,Databricks,Staff Technical Program Manager- Security,"Governance, Risk & Compliance (GRC)",false,"Mountain View, California; San Francisco, California",222500,264200,305900
+AI Security,The Browser Company,"Senior Staff Security Engineer, AI Trust & Safety",Security Engineering,true,Remote - North America,225000,262500,300000
+AI Security,The Browser Company,Offensive AI Security Engineer,Offensive Security & Pentesting,true,Remote - North America,225000,262500,300000
+AI Security,Anthropic,"Supplier Security & Assurance, Security GRC","Governance, Risk & Compliance (GRC)",false,"San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",255000,262500,270000
+AI Security,Ripple,"Senior Staff Security Engineer, AI Security",Security Engineering,false,"New York, NY, United States",224000,262000,300000
+AI Security,Ripple,"Senior Staff Security Engineer, AI Security",Security Engineering,false,"San Francisco, CA, United States",232000,261000,290000
+AI Security,Anthropic,Technical Cyber Threat Investigator,Threat Intelligence,false,"San Francisco, CA; San Francisco, CA | New York City, NY | Washington, DC",230000,260000,290000
+AI Security,Life360,"Senior Staff AI Security Engineer, AI Platform (AI Native)",Security Engineering,true,"Remote, USA",209000,259000,309000
+AI Security,Openai,Red Team - Cyber,Offensive Security & Pentesting,false,San Francisco,198000,259000,320000
+AI Security,Databricks,Senior Staff Software Engineer - IAM,Identity & Access Management (IAM),false,"Seattle, Washington",220400,258900,297400
+AI Security,Docker,"Principal Software Engineer, AI Tools and Security (Seattle or SF Bay Area)",Security Engineering,true,"Seattle, WA",198000,258500,319000
+AI Security,Brain Co,"Security Engineer, Application & AI",Application Security (AppSec),true,Remote,190000,257500,325000
+AI Security,Brain Co,"Security Engineer, AI Infrastructure",Cloud Security,true,Remote,190000,257500,325000
+AI Security,Brain Co,"Security Engineer, AI Platform",Security Engineering,false,San Francisco Bay Area,190000,257500,325000
+AI Security,Databricks,Senior Staff Software Engineer - Security Infrastructure,Security Engineering,false,"Bellevue, Washington",217200,252800,288400
+AI Security,Dropbox,"Senior Security Engineer, AI Security",Security Engineering,true,Remote - US: Select locations,214200,252000,289800
+AI Security,Affirm,"Staff Security Engineer, Enterprise AI",Security Architecture,true,Remote US,220000,250000,280000
+AI Security,Palo Alto Networks,Sr Principal Machine Learning Engineer (Advanced Threat Protection),Security Engineering,false,"Santa Clara, United States of America",190400,249200,308000
+AI Security,Lila Sciences,"Staff / Principal Security Engineer, AI Safety and Security",Security Architecture,false,"Cambridge, MA USA; London, UK; San Francisco, CA USA",192000,249000,306000
+AI Security,Openai,"Technical Program Manager, Cyber Preparedness","Governance, Risk & Compliance (GRC)",false,San Francisco,207000,246000,285000
+AI Security,Sentinelone,"Principal Software Engineer, AI SIEM",Security Engineering,true,United States - Remote,205600,244300,283000
+AI Security,Openai,"Forward Deployed Engineer (FDE), Cyber - NYC",Security Architecture,false,New York City,185000,242500,300000
+AI Security,Openai,"Forward Deployed Engineer (FDE), Cyber - SF",Security Architecture,false,San Francisco,185000,242500,300000
+AI Security,Tanium,"Senior Software Engineer, AI Security",Security Engineering,false,"Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid)",191000,242000,293000
+AI Security,Coreweave,"Senior Manager, Security Engineering, Offensive Security",Security Leadership (CISO / Director),false,"Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",207000,241000,275000
+AI Security,Coreweave,"Staff Engineer, Security Products – Cryptography, RKE & Confidential Computing",Security Engineering,false,"Sunnyvale, CA",207000,241000,275000
+AI Security,Coreweave,"Staff Security Engineer, Detection Engineering",Security Leadership (CISO / Director),false,"Bellevue, WA / Sunnyvale, CA / New York, NY / Livingston, NJ / San Francisco, CA",207000,241000,275000
+AI Security,Coreweave,"Senior Manager, Cyber Threat Intelligence",Security Leadership (CISO / Director),false,"Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",207000,241000,275000
+AI Security,Doordash,"Staff Security Engineer, Proactive Security - AI",Security Engineering,true,United States - Remote,193800,239400,285000
+AI Security,Motion Recruitment,"IT CTEM Lead (Exposure Management/AI Security) - Seattle, WA",Security Operations (SOC / IR),false,"Seattle, United States",208000,239200,270400
+AI Security,Mercor,Responsible AI / Security Specialist,Offensive Security & Pentesting,true,Remote (United States),187200,239200,291200
+AI Security,Openai,Novel Abuse Red Teamer,Offensive Security & Pentesting,false,San Francisco,158400,239200,320000
+AI Security,Xai,Lead Security Architect,Security Architecture,false,"San Francisco, CA",225000,237500,250000
+AI Security,Lantern,"Director, Application & AI Security",Security Leadership (CISO / Director),false,"New York, NY - Hybrid (3x in office/week)",200000,237500,275000
+AI Security,Databricks,Staff Software Engineer - IAM,Security Leadership (CISO / Director),false,"Mountain View, California",190900,232800,274700
+AI Security,Coreweave,"Staff Software Engineer, IAM",Identity & Access Management (IAM),false,"New York, NY / Sunnyvale, CA",188000,231500,275000
+AI Security,Databricks,Senior Staff Security Assurance Engineer - Public Sector,"Governance, Risk & Compliance (GRC)",true,Remote - Virginia; Remote - Washington D.C.; United States,194800,231325,267850
+AI Security,Databricks,Staff Software Engineer - Security Infrastructure,Security Engineering,false,"Bellevue, Washington",221200,231150,241100
+AI Security,Openai,"Manager, Cyber - Applied AI Architect ",Security Leadership (CISO / Director),false,San Francisco,217000,229000,241000
+AI Security,Openai,"GRC Technical Program Manager, Product Lifecycle Assurance","Governance, Risk & Compliance (GRC)",false,San Francisco,216000,228000,240000
+AI Security,Databricks,Staff Security Detection Engineer,Security Engineering,false,"Mountain View, California; San Francisco, California",190000,225625,261250
+AI Security,Databricks,Staff Technical Program Manager- Security,"Governance, Risk & Compliance (GRC)",false,"Bellevue, Washington; Seattle, Washington",189800,225350,260900
+AI Security,Zscaler,"Principal Software Development Engineer, AI Security (C++/Rust/Go)",Security Engineering,false,"Bellevue, Washington, USA; Santa Clara, California, USA",185500,225250,265000
+AI Security,Openai,Senior Technical Program Manager - Security,"Governance, Risk & Compliance (GRC)",true,US - Remote,165400,225200,285000
+AI Security,Trellix,"Senior Distinguished Engineer, AI Safety & Security",Security Engineering,true,Remote United States,200000,225000,250000
+AI Security,Liftoff,"Application Security Engineer, Generative AI",Application Security (AppSec),true,United States (Remote),200000,225000,250000
+AI Security,Capco,"Managing Principal, Cybersecurity and AI",Security Leadership (CISO / Director),false,US - New York,198000,223000,248000
+AI Security,Databricks,Sr Staff Technical Program Manager- Security,"Governance, Risk & Compliance (GRC)",false,"Mountain View, California; San Francisco, California",189800,222980,256160
+AI Security,Databricks,Staff Software Engineer - Security Infrastructure,Security Engineering,false,"Mountain View, California",190900,222325,253750
+AI Security,Databricks,Staff Software Engineer - IAM,Identity & Access Management (IAM),false,"Bellevue, Washington",181300,221150,261000
+AI Security,Openai,Security Program Manager,"Governance, Risk & Compliance (GRC)",true,US - Remote,129600,219800,310000
+AI Security,Openai,"Cyber Enablement Lead, Gov",Security Architecture,false,"Washington, DC",207000,218500,230000
+AI Security,Spacex,Sr. AI Security Software Engineer (Starshield),Security Engineering,false,"Hawthorne, CA",170000,217500,265000
+AI Security,Plaid,AI Security Engineer,Security Engineering,false,Seattle Office,188748,215712,242676
+AI Security,Hackajob,"Senior Director, AI Cyber Programs & Emerging Technology",Security Leadership (CISO / Director),false,"Atlanta, United States",202000,215500,229000
+AI Security,Ahead,"Principal Forward Deployed Engineer, AI Security",Security Architecture,true,United States,200000,215000,230000
+AI Security,Palo Alto Networks,Principal Machine Learning Engineer (Advanced Threat Protection),Security Engineering,false,Office - USA - CA - Headquarters,163200,213600,264000
+AI Security,Zscaler,Principal AI Security Specialist - East,Security Architecture,true,"Remote - Massachusetts, USA; Remote - New Jersey, USA; Remote - New York, USA; Remote - Pennsylvania, USA",175875,213563,251250
+AI Security,Zscaler,Principal AI Security Specialist - Federal,Security Architecture,true,"McLean, Virginia, USA; Remote - D.C., USA",175875,213563,251250
+AI Security,Qualified Health,"Senior Security Engineer, AI & Healthcare",Security Engineering,true,"Palo Alto, CA",200000,212500,225000
+AI Security,Hackajob,Lead AI Security Engineer,Security Engineering,false,"McLean, United States",150000,212500,275000
+Entry / Junior,Two Six Technologies,"Associate Director, Cybersecurity Engineer",Security Leadership (CISO / Director),false,"Laurel, Maryland",200000,232500,265000
+Entry / Junior,Dragos,Associate Principal Incident Responder - Public Sector,Security Operations (SOC / IR),true,United States,170000,170000,170000
+Entry / Junior,Palo Alto Networks,Intern - Security Researcher - PhD Pipline,Threat Intelligence,false,Office - USA - CA - Headquarters,129100,168963,208825
+Entry / Junior,Spacex,"New Graduate Engineer, Software Security - '26/'27 (Starlink)",Security Engineering,false,"Palo Alto, CA",140000,157500,175000
+Entry / Junior,Figma,"PhD Intern, Security Engineer (2027)",Security Engineering,false,"San Francisco, CA • New York, NY",153920,153920,153920
+Entry / Junior,Spacex,"New Graduate Engineer, Software Security - '26/'27 (Starlink)",Security Engineering,false,"Redmond, WA",130000,147500,165000
+Entry / Junior,Spacex,"New Graduate Engineer, Security Software (Starshield)",Security Engineering,false,"Hawthorne, CA",130000,145000,160000
+Entry / Junior,Coinbase,Security Engineer Intern,Offensive Security & Pentesting,false,"Hybrid - New York, NY",124800,124800,124800
+Entry / Junior,Tanium,Cloud Security Intern,Cloud Security,false,"Durham, NC (Hybrid)",114400,114400,114400
+Entry / Junior,Appian,Information Security Engineer Intern,Security Engineering,false,"McLean, Virginia",104000,104000,104000
+Entry / Junior,Riveron,Cyber Security - Senior Associate,"Governance, Risk & Compliance (GRC)",true,United States - Remote,84000,103500,123000
+Entry / Junior,Hackajob,Jr. Information Systems Security Officer (SAP ISSO),"Governance, Risk & Compliance (GRC)",false,"Cedar Rapids, United States",68900,100000,131100
+Entry / Junior,Robinhood,Enterprise Security Intern (Summer 2027),"Governance, Risk & Compliance (GRC)",false,"Menlo Park, CA",93600,93600,93600
+Entry / Junior,Coalition,Associate Incident Response Analyst,Security Operations (SOC / IR),false,"Denver, CO",86400,86400,86400
+Entry / Junior,Illumio,"Engineering Intern, Security Platforms",Security Engineering,false,"Sunnyvale, California - HQ",76960,76960,76960
+Entry / Junior,Illumio,Security and Compliance Analyst Intern,"Governance, Risk & Compliance (GRC)",false,"Sunnyvale, California - HQ",76960,76960,76960
+Entry / Junior,Illumio,"Security Research, Intern",Threat Intelligence,false,"Sunnyvale, California - HQ",76960,76960,76960
+Entry / Junior,Cobalt,Associate Security Researcher,Offensive Security & Pentesting,true,Remote - US (East or Central),60000,70000,80000
+Entry / Junior,Oneleet,Associate Security Program Manager,"Governance, Risk & Compliance (GRC)",true,US/LATAM - Remote,35000,50000,65000
+Entry / Junior,Motion Recruitment,Junior SOC Monitoring Analyst – 2nd Shift,Security Operations (SOC / IR),false,"Farmington, United States",41600,49920,58240
+Entry / Junior,Rocket Lab,Security Analyst Intern Summer 2027,"Governance, Risk & Compliance (GRC)",false,"Albuquerque, NM",37440,37440,37440
+Entry / Junior,Hackajob,Associate Cyber Security Analyst,Security Operations (SOC / IR),false,"Springfield, United States",,,
+Entry / Junior,Carvana,"Associate, Field Security (2nd Shift / Sun-Thu)",Security Engineering,false,"Chandler, Arizona, United States",,,
+Entry / Junior,Salt Security,Cyber Analyst (Entry Level),Security Operations (SOC / IR),false,Tel Aviv,,,
+Entry / Junior,Netcompany,Junior/Mid Security Engineer,Security Engineering,false,"Athens, Greece",,,
+Entry / Junior,Appliedwork,"Cybersecurity Expert (Junior to Mid-Level, US)",Security Engineering,true,Remote (United States),,,
+Entry / Junior,Hackajob,Global Cybersecurity Education and Awareness Associate,"Governance, Risk & Compliance (GRC)",false,"Bournemouth, United Kingdom",,,
+Entry / Junior,Proarch,Cybersecurity Intern - Security Consulting,Offensive Security & Pentesting,true,"Atlanta, Georgia, United States; Rochester, New York, United States",,,
+Entry / Junior,Thales,Junior SOC Analyst,Security Operations (SOC / IR),false,Madrid Emilio Vargas,,,
+Entry / Junior,Motion Recruitment,Junior to Mid level Threat and Vulnerability Management Engineer,Security Operations (SOC / IR),true,"Dallas, United States",,,
+Entry / Junior,Long View Systems,"SOC Analyst, Junior",Security Operations (SOC / IR),false,Calgary,,,
+Entry / Junior,Integrity360,L1 SOC Analyst - Sofia,Security Operations (SOC / IR),false,Sofia,,,
+Entry / Junior,Inetum,Analista Junior de Gobierno de Seguridad (CISO Office),"Governance, Risk & Compliance (GRC)",false,"Bogotá, Bogota, Colombia",,,
+Entry / Junior,Thoropass,Junior Penetration Tester,Offensive Security & Pentesting,false,"LATAM, India",,,
+Entry / Junior,Dragos,Associate Principal Consultant - ICS/OT Cybersecurity,Security Architecture,true,United Kingdom,,,
+Entry / Junior,Inetum,Junior Threat Intelligence & Hunting Analyst,Security Operations (SOC / IR),false,"Lisbon, Portugal",,,
+Entry / Junior,Inetum,Identity & Security Administrator (L1/L2),Identity & Access Management (IAM),false,"Braga, Portugal",,,
+Entry / Junior,Cloudsek,Customer Threat Advisor - Intern (Offensive),Security Architecture,false,"Bengaluru, Karnataka, India",,,
+Entry / Junior,Thoropass,"Senior Associate, InfoSec Solutions","Governance, Risk & Compliance (GRC)",true,LATAM,,,
+Entry / Junior,True Zero Technologies,Cyber Defense Incident Responders - Jr. (R-00269),Security Operations (SOC / IR),false,Washington DC,,,
+Entry / Junior,True Zero Technologies,Cyber Defense Analyst - Jr (R-00264),Security Operations (SOC / IR),false,Washington DC,,,
+Entry / Junior,Hackajob,Associate Information Security Analyst,Security Operations (SOC / IR),false,"Stockport, United Kingdom",,,
+Entry / Junior,Asymmetric Re,Associate Security Engineer - IT,Security Engineering,true,AMER,,,
+Entry / Junior,Clearwater,Junior SOC 2 Type 2 Auditor,"Governance, Risk & Compliance (GRC)",false,Pune (M.H),,,
+Entry / Junior,Clearwater,"Junior Consultant – Vulnerability Assessment, Penetration Testing & Red Teaming",Offensive Security & Pentesting,false,Pune (M.H),,,
+Entry / Junior,True Zero Technologies,Junior Cyber Security Analyst (R-00168),"Governance, Risk & Compliance (GRC)",false,Fairfax County,,,
+Entry / Junior,Hackajob,Vulnerability Researcher Intern – 2027,Offensive Security & Pentesting,false,"Palm Bay, United States",,,
+Entry / Junior,Aift,"AI Security Intern, Vulcan",Offensive Security & Pentesting,false,Taipei / SouthEast Asia,,,
+Entry / Junior,Long View Systems,"Future Opportunity - SOC Analyst, Junior",Security Operations (SOC / IR),false,"Calgary, Edmonton",,,
+Entry / Junior,Ontinue,Associate Microsoft Cybersecurity Advisor,Security Architecture,false,"Zürich, Switzerland",,,
+Entry / Junior,Foundant,Junior Security Engineer,Security Operations (SOC / IR),true,"Australia, United Kingdom, Remote (United States)",,,
+Entry / Junior,Motion Recruitment,Junior AI Security Engineer/Pen Testing/Red Team,Application Security (AppSec),false,"Philadelphia, United States",,,
+Entry / Junior,Hackajob,Junior Information System Security Officer,"Governance, Risk & Compliance (GRC)",false,"Fort Meade, United States",,,
+Entry / Junior,Hackajob,Graduate Product Security Engineer,Application Security (AppSec),false,"Luton, United Kingdom",,,
+Entry / Junior,Hackajob,Technology Risk and Controls Manager - Senior Associate (Cybersecurity & Technology Controls),"Governance, Risk & Compliance (GRC)",false,"Bournemouth, United Kingdom",,,
+Entry / Junior,Hackajob,Associate Security Engineer - AI Agent Development (Cybersecurity & Technology Controls),Security Engineering,false,"Dublin, Ireland",,,
+Entry / Junior,Hackajob,Junior Vulnerability Researcher - September 2027,Offensive Security & Pentesting,false,"Cheltenham, United Kingdom",,,
+Entry / Junior,Trellix,Associate Security Researcher Intern,Security Engineering,true,Remote Singapore,,,
+Entry / Junior,Methods,SOC Analyst - Tier 1,Security Operations (SOC / IR),false,"London, England, United Kingdom",,,
+Entry / Junior,European Dynamics,Junior Cyber-Security Engineer,Security Operations (SOC / IR),false,"Athens, Attica, Greece",,,
+Entry / Junior,European Dynamics,Junior Information Security Consultant,"Governance, Risk & Compliance (GRC)",false,"Marousi, Attica, Greece",,,
+Entry / Junior,Justmarkets,Security Operations Analyst (L1/L2),Security Operations (SOC / IR),true,Europe,,,
+Entry / Junior,Cohesity,Security Governance & Risk Intern,"Governance, Risk & Compliance (GRC)",false,Cohesity - Heathrow,,,
+Entry / Junior,Trellix,Associate Security Researcher,Application Security (AppSec),true,Remote Malaysia,,,
+Entry / Junior,Case Iq,Security Assurance Associate,"Governance, Risk & Compliance (GRC)",true,Canada,,,
+Entry / Junior,Fp Digital Business Solutions,(Junior) DevOps Security Engineer (m/w/d),Security Engineering,true,Germany,,,
+Entry / Junior,Ioactive,Associate Security Consultant,Security Architecture,false,"Madrid, Spain",,,
+Entry / Junior,Integrity360,Junior GRC Consultant,"Governance, Risk & Compliance (GRC)",false,"Brussels, Auderghem",,,
+Entry / Junior,Aift,"(Junior / Mid) AI Security Analyst, Vulcan",Offensive Security & Pentesting,false,Taipei / Singapore / Malaysia / UAE,,,
+Entry / Junior,Galaxy,"Associate, Blockchain Security Engineer",Security Engineering,false,India,,,
+Entry / Junior,Xsolla,Junior Application Security Specialist,Application Security (AppSec),false,Baku,,,
+Entry / Junior,Thoropass,"ISO Senior Associate, InfoSec Solutions","Governance, Risk & Compliance (GRC)",true,LATAM,,,
+Entry / Junior,Certik,Blockchain Security Expert Intern - AI Track,Security Engineering,true,"New York, New York / Remote",,,
+Entry / Junior,Solidgate,Junior Information Security Engineer,Security Engineering,false,Kyiv,,,
+Entry / Junior,Alan,Security Engineer Junior - GRC,"Governance, Risk & Compliance (GRC)",true,Anywhere in France,,,
+Entry / Junior,Saviynt,Associate Principal Engineer - Threat Researcher,Threat Intelligence,false,"Bengaluru, India",,,
+Entry / Junior,Cloudsek,Security Consultant Intern,Security Architecture,false,"Bengaluru, Karnataka, India",,,
+Entry / Junior,Agoda,"[Cooperative Internship 2027] Security Analyst Intern, Security team",Security Operations (SOC / IR),false,Bangkok,,,
+Entry / Junior,Avepoint,Junior Security Engineer,Offensive Security & Pentesting,false,"Da Nang, Da Nang, Vietnam",,,
+Entry / Junior,Palo Alto Networks,Intern - GRC Engineer,"Governance, Risk & Compliance (GRC)",false,Office - USA - CA - Headquarters,,,
