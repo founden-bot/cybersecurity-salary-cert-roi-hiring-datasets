@@ -1,0 +1,11 @@
+specialty,open_roles,remote_roles,remote_pct,pay_n,pay_disclosure_pct,p25_usd,median_usd,p75_usd,p90_usd
+Security Engineering,910,307,33.7,439,48.2,160000,202482,239400,282800
+Security Operations (SOC / IR),499,235,47.1,166,33.3,123125,164000,206500,235040
+"Governance, Risk & Compliance (GRC)",461,126,27.3,214,46.4,135000,162500,203790,243770
+Security Architecture,441,188,42.6,113,25.6,157000,199342,237500,267620
+Security Leadership (CISO / Director),410,194,47.3,185,45.1,195000,232500,275000,317342
+Application Security (AppSec),382,165,43.2,185,48.4,160000,195000,230100,274000
+Offensive Security & Pentesting,254,112,44.1,90,35.4,145000,185917,216969,262920
+Identity & Access Management (IAM),180,61,33.9,71,39.4,159225,200000,231000,260450
+Cloud Security,142,56,39.4,63,44.4,161750,190000,226750,256875
+Threat Intelligence,99,34,34.3,35,35.4,145475,172000,205625,228080
