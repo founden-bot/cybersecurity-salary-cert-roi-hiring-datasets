@@ -50,3 +50,11 @@ Released under **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. C
   - [2027 US Cybersecurity Salary & Certification ROI Benchmark](https://cyberjobs.cc/learn/us-cybersecurity-salary-and-certification-roi-2027)
   - [Remote Cybersecurity AI-Trainer & Red-Teaming Programs (2027 US & Canada)](https://cyberjobs.cc/learn/remote-cybersecurity-ai-trainer-and-red-team-programs-2027)
   - [Cybersecurity AI, Recruiting & Lab Program Dossiers (17 Programs)](https://cyberjobs.cc/programs)
+
+### Cross-Platform Mirrors & Permanent Citations (2027 US & Canada Release)
+
+- **Kaggle Dataset:** https://www.kaggle.com/datasets/cyberjobscc/us-canada-cybersecurity-cleared-dod8140-2027
+- **Hugging Face Dataset:** https://huggingface.co/datasets/cyberjobs/cybersecurity-salary-cert-roi-2026-2027
+- **GitLab Mirror:** https://gitlab.com/cyberjobs-cc/cyberjobs/-/tree/main/benchmarks
+- **Dev.to (DoD 8140 & Cleared 2027):** https://dev.to/cyberjobscc/2027-dod-8140-8570-cleared-cybersecurity-hiring-benchmark-tssci-secret-state-hubs-baseline-2nib
+- **Dev.to (Canada & US Cross-Border 2027):** https://dev.to/cyberjobscc/2027-canada-us-cross-border-cybersecurity-hiring-benchmark-2204-us-327-canadian-live-roles-1okk
