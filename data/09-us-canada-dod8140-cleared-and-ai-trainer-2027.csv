@@ -1,0 +1,21 @@
+segment,category,geography,live_open_roles_dec_2026,typical_low_usd,median_usd,typical_high_usd,primary_hub_url,notes
+US Cybersecurity Market,All Specialties,United States,2204,152500,192000,275000,https://cyberjobs.cc/countries/united-states,Employer-stated annual base ranges read every 3 hours from 754 direct ATS feeds
+Canada Cybersecurity Market,All Specialties,Canada,327,125000,175000,275000,https://cyberjobs.cc/countries/canada,Toronto Vancouver Montreal Ottawa and North America remote roles
+Security Leadership,Specialty,US & Global,410,195000,233000,365000,https://cyberjobs.cc/roles/security-leadership,CISO VP Security Director and Manager seats
+Security Engineering,Specialty,US & Global,896,159000,200000,347000,https://cyberjobs.cc/roles/security-engineering,Highest-volume technical cybersecurity hiring track
+Application & Product Security,Specialty,US & Global,377,160000,200000,333000,https://cyberjobs.cc/roles/application-security,AppSec DevSecOps and product security engineering
+Security Architecture & Consulting,Specialty,US & Global,449,156000,198000,321000,https://cyberjobs.cc/roles/security-architecture,Enterprise cloud and customer-facing security architecture
+Identity & Access Management,Specialty,US & Global,179,155000,198000,305000,https://cyberjobs.cc/roles/identity-access,IAM PAM Entra ID Okta and Zero Trust architecture
+Cloud Security,Specialty,US & Global,138,162000,190000,307000,https://cyberjobs.cc/roles/cloud-security,AWS Azure GCP and Kubernetes security engineering
+Penetration Testing & Red Team,Specialty,US & Global,252,140000,186000,306000,https://cyberjobs.cc/roles/offensive-security,OSCP PNPT HTB CPTS offensive and adversary emulation roles
+Threat Intelligence & Research,Specialty,US & Global,99,145000,172000,273000,https://cyberjobs.cc/roles/threat-intelligence,CTI malware analysis and vulnerability research
+Security Operations & IR,Specialty,US & Global,497,125000,163000,283000,https://cyberjobs.cc/roles/security-operations,SOC Tier 1-3 SIEM detection engineering and DFIR
+Governance Risk & Compliance,Specialty,US & Global,461,134000,162000,285000,https://cyberjobs.cc/roles/governance-risk-compliance,SOC 2 ISO 27001 FedRAMP RMF and IT audit roles
+Cleared TS/SCI & Polygraph,US Defense & Intel,United States,180,144000,185000,280000,https://cyberjobs.cc/cleared-cybersecurity-jobs/ts-sci,Active and sponsorship-eligible cleared US billets across defense contractors
+DoD 8140 / 8570 Baseline,Certification Track,United States,3758,125000,171800,285000,https://cyberjobs.cc/cybersecurity-certifications/paths/dod-8140-cleared-cybersecurity-certifications-2027,Security+ CySA+ CASP+/SecurityX and CISSP defense workforce alignment
+micro1 Cybersecurity Expert,Remote Cyber-AI-Trainer,US Canada & Global,5,124800,187200,249600,https://cyberjobs.cc/programs/micro1-cybersecurity,Hourly $60-$120/hr global + $150k-$250k/yr US specialist roles
+Mercor Offensive Security & CVE,Remote Cyber-AI-Trainer,US & Canada,3,124800,208000,374400,https://cyberjobs.cc/programs/mercor-security,Hourly $60-$180+/hr offensive security and CVE evaluation sprints
+AfterQuery Security & CTF,Remote Cyber-AI-Trainer,US Canada & UK,2,166400,249600,312000,https://cyberjobs.cc/programs/afterquery-security,Hourly $80-$150+/hr pentest CTF and cryptography evaluation
+Fleet AI Security GRC & IAM,Remote Cyber-AI-Trainer,US & Canada,2,124800,187200,249600,https://cyberjobs.cc/programs/fleet-ai-security,Hourly $60-$120/hr GRC compliance and access governance evaluation
+Motion Recruitment US & Canada,Recruiting Marketplace,US & Canada,59,130000,175000,260000,https://cyberjobs.cc/programs/motion-recruitment-cybersecurity,W-2 hourly contract and direct-hire cybersecurity staffing
+hackajob US & UK Security,Recruiting Marketplace,US & UK,343,140000,185000,280000,https://cyberjobs.cc/programs/hackajob-cybersecurity,Enterprise bank and defense contractor security engineering roles
