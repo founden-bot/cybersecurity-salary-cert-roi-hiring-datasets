@@ -38,3 +38,15 @@ Plus the complete anonymized 3,778-role market snapshot: [`data/00-cyberjobs-ope
 
 Released under **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. Cite as:
 > CyberJobs.cc Research (2026). *2026-2027 Cybersecurity Salary, Certification ROI & Hiring Demand Open Datasets (v2026.12)*. Available at https://cyberjobs.cc/pay.
+
+## December 14, 2026 Expansion: 2027 US & Canada Cleared, DoD 8140 & Remote Cyber-AI-Trainer Benchmark
+
+- **Dataset CSV:** [data/09-us-canada-dod8140-cleared-and-ai-trainer-2027.csv](data/09-us-canada-dod8140-cleared-and-ai-trainer-2027.csv) (2,204 US roles, 327 Canadian roles, 10 specialty salary bands, cleared TS/SCI & DoD 8140 benchmarks, and remote cyber-AI-trainer program rates)
+- **Full Open-Web Benchmark Report:** [docs/us-canada-2027-hiring-and-cleared-benchmark.md](docs/us-canada-2027-hiring-and-cleared-benchmark.md)
+- **Live Interactive US & Canada Hubs on CyberJobs.cc:**
+  - [US Cybersecurity Jobs (2,204 live roles)](https://cyberjobs.cc/countries/united-states) | [Canada Cybersecurity Jobs (327 live roles)](https://cyberjobs.cc/countries/canada)
+  - [Cleared Cybersecurity Jobs (TS/SCI, Top Secret, Secret, Public Trust, Remote)](https://cyberjobs.cc/cleared-cybersecurity-jobs)
+  - [DoD 8140 & 8570 Cleared Cybersecurity Hiring Guide (2027)](https://cyberjobs.cc/learn/dod-8140-cybersecurity-certifications-and-cleared-hiring-2027)
+  - [2027 US Cybersecurity Salary & Certification ROI Benchmark](https://cyberjobs.cc/learn/us-cybersecurity-salary-and-certification-roi-2027)
+  - [Remote Cybersecurity AI-Trainer & Red-Teaming Programs (2027 US & Canada)](https://cyberjobs.cc/learn/remote-cybersecurity-ai-trainer-and-red-team-programs-2027)
+  - [Cybersecurity AI, Recruiting & Lab Program Dossiers (17 Programs)](https://cyberjobs.cc/programs)
