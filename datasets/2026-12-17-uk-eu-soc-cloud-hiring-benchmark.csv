@@ -1,0 +1,35 @@
+date,dimension,segment,open_roles,new_7d,median_low_usd,median_mid_usd,median_high_usd,source_url
+2026-12-17,specialty,Security Engineering,889,109,165000,203000,235000,https://cyberjobs.cc/roles/security-engineering
+2026-12-17,specialty,Security Operations (SOC / IR),509,68,140000,166400,190000,https://cyberjobs.cc/roles/security-operations
+2026-12-17,specialty,Security Architecture,449,57,170000,197500,220000,https://cyberjobs.cc/roles/security-architecture
+2026-12-17,specialty,GRC & Compliance,449,53,135160,162000,185492,https://cyberjobs.cc/roles/governance-risk-compliance
+2026-12-17,specialty,Security Leadership,407,51,200000,232650,267050,https://cyberjobs.cc/roles/security-leadership
+2026-12-17,specialty,Application Security,368,28,170000,200000,230000,https://cyberjobs.cc/roles/application-security
+2026-12-17,specialty,Offensive Security,254,25,152831,187075,208000,https://cyberjobs.cc/roles/offensive-security
+2026-12-17,specialty,Identity & Access (IAM),174,16,165000,195000,222000,https://cyberjobs.cc/roles/identity-access
+2026-12-17,specialty,Cloud Security,142,12,160000,187136,227010,https://cyberjobs.cc/roles/cloud-security
+2026-12-17,specialty,Threat Intelligence,99,14,142000,176000,210512,https://cyberjobs.cc/roles/threat-intelligence
+2026-12-17,country,United States,2067,0,,,,https://cyberjobs.cc/countries/united-states
+2026-12-17,country,United Kingdom (ATS direct),374,,,,,https://cyberjobs.cc/learn/cybersecurity-jobs-in-the-uk-2027
+2026-12-17,country,Canada,208,,,,,https://cyberjobs.cc/learn/cybersecurity-jobs-in-canada
+2026-12-17,country,France,180,,,,,https://cyberjobs.cc/countries/france
+2026-12-17,country,Spain,166,,,,,https://cyberjobs.cc/countries/spain
+2026-12-17,country,Germany,132,,,,,https://cyberjobs.cc/countries/germany
+2026-12-17,country,Ireland,98,,,,,https://cyberjobs.cc/countries/ireland
+2026-12-17,country,Sweden,84,,,,,https://cyberjobs.cc/countries/sweden
+2026-12-17,country,Netherlands,77,,,,,https://cyberjobs.cc/countries/netherlands
+2026-12-17,country,Switzerland,67,,,,,https://cyberjobs.cc/countries/switzerland
+2026-12-17,certification,CISSP,780,,,,,https://cyberjobs.cc/cybersecurity-certifications/cissp
+2026-12-17,certification,ISO 27001,699,,,,,https://cyberjobs.cc/grc-compliance-jobs
+2026-12-17,certification,GIAC (GCIH/GCIA/GCFA/GSEC),391,,,,,https://cyberjobs.cc/learn/soc-analyst-to-cloud-security-certifications-2027
+2026-12-17,certification,CISM,344,,,,,https://cyberjobs.cc/cybersecurity-certifications/cism
+2026-12-17,certification,OSCP,267,,,,,https://cyberjobs.cc/cybersecurity-certifications/oscp
+2026-12-17,certification,CISA,241,,,,,https://cyberjobs.cc/cybersecurity-certifications/cisa
+2026-12-17,certification,CompTIA Security+,234,,,,,https://cyberjobs.cc/cybersecurity-certifications/security-plus
+2026-12-17,certification,CCSP,194,,,,,https://cyberjobs.cc/cybersecurity-certifications/ccsp
+2026-12-17,certification,NIS2 / DORA,146,,,,,https://cyberjobs.cc/learn/european-cybersecurity-jobs-nis2-dora-2027
+2026-12-17,certification,AWS Certified Security Specialty,119,,,,,https://cyberjobs.cc/roles/cloud-security
+2026-12-17,certification,CompTIA CySA+,98,,,,,https://cyberjobs.cc/cybersecurity-certifications/cysa-plus
+2026-12-17,certification,Microsoft AZ-500,71,,,,,https://cyberjobs.cc/roles/cloud-security
+2026-12-17,certification,CKS (Kubernetes Security),37,,,,,https://cyberjobs.cc/roles/cloud-security
+2026-12-17,certification,CREST,27,,,,,https://cyberjobs.cc/learn/cybersecurity-jobs-in-the-uk-2027
