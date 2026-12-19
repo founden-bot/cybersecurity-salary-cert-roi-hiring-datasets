@@ -70,13 +70,14 @@ Released under **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. C
 
 Direct canonical pages and machine-readable endpoints updated continuously from 867 employer ATS boards (CC BY 4.0):
 
-- **Europe & UK Hiring Hub (891 open roles):** https://cyberjobs.cc/cybersecurity-jobs/europe | [NIS2 & DORA 2027 Guide](https://cyberjobs.cc/learn/european-cybersecurity-jobs-nis2-dora-2027)
+- **Europe & UK Hiring Hub (891 open roles):** https://cyberjobs.cc/cybersecurity-jobs/europe | [Where to Find Cybersecurity Jobs in Europe & the UK](https://cyberjobs.cc/learn/where-to-find-cybersecurity-jobs-in-europe) | [NIS2 & DORA 2027 Guide](https://cyberjobs.cc/learn/european-cybersecurity-jobs-nis2-dora-2027)
+- **Permanent Zenodo Archive (CC BY 4.0):** [DOI 10.5281/zenodo.25413706](https://doi.org/10.5281/zenodo.25413706) (Q1 2027 US & European Cybersecurity Hiring, Salary & AI Red-Teaming Benchmark PDF + CSVs)
 - **US Cleared & Federal Compliance (441 roles):** https://cyberjobs.cc/cleared-cybersecurity-jobs | [ISSO, RMF & FedRAMP](https://cyberjobs.cc/federal-compliance-jobs)
 - **GRC, Compliance & IT Audit Jobs:** https://cyberjobs.cc/grc-compliance-jobs
 - **Entry-Level & Junior Cybersecurity Jobs:** https://cyberjobs.cc/entry-level-cybersecurity-jobs
 - **Cybersecurity Salary Report & SOC Roles:** https://cyberjobs.cc/cybersecurity-salary-report | [SOC & Incident Response](https://cyberjobs.cc/roles/security-operations) | [Remote Cybersecurity Jobs](https://cyberjobs.cc/remote-cybersecurity-jobs)
 - **Major US & European Metro Hubs:** [Washington DC](https://cyberjobs.cc/cybersecurity-jobs/washington-dc) | [New York](https://cyberjobs.cc/cybersecurity-jobs/new-york) | [London](https://cyberjobs.cc/cybersecurity-jobs/london) | [Berlin](https://cyberjobs.cc/cybersecurity-jobs/berlin) | [Amsterdam](https://cyberjobs.cc/cybersecurity-jobs/amsterdam) | [Lisbon](https://cyberjobs.cc/cybersecurity-jobs/lisbon) | [Warsaw](https://cyberjobs.cc/cybersecurity-jobs/warsaw) | [Zurich](https://cyberjobs.cc/cybersecurity-jobs/zurich) | [Toronto](https://cyberjobs.cc/cybersecurity-jobs/toronto)
-- **AI Assistants & Agent Endpoints (Public, No Auth):** Remote MCP Server (`https://cyberjobs.cc/api/mcp`), A2A Agent Card (`https://cyberjobs.cc/.well-known/agent.json`), Open Data API (`https://cyberjobs.cc/api/v1/jobs`), `llms.txt` (`https://cyberjobs.cc/llms.txt`), `llms-full.txt` (`https://cyberjobs.cc/llms-full.txt`), and [Open Data Reference](https://cyberjobs.cc/data).
+- **AI Assistants & Agent Endpoints (Public, No Auth):** Remote MCP Server (`https://cyberjobs.cc/api/mcp`), MCP Server Card (`https://cyberjobs.cc/.well-known/mcp/server-card.json`), A2A Agent Card (`https://cyberjobs.cc/.well-known/agent.json`), APIs.json (`https://cyberjobs.cc/apis.json`), Open Data API (`https://cyberjobs.cc/api/v1/jobs`), `llms.txt` (`https://cyberjobs.cc/llms.txt`), `llms-full.txt` (`https://cyberjobs.cc/llms-full.txt`), and [Open Data Reference](https://cyberjobs.cc/data).
 
 ### Q1 2027 Remote AI Red-Teaming & Cybersecurity Evaluation Pay (Added Dec 19, 2026)
 
