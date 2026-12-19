@@ -77,3 +77,11 @@ Direct canonical pages and machine-readable endpoints updated continuously from 
 - **Cybersecurity Salary Report & SOC Roles:** https://cyberjobs.cc/cybersecurity-salary-report | [SOC & Incident Response](https://cyberjobs.cc/roles/security-operations) | [Remote Cybersecurity Jobs](https://cyberjobs.cc/remote-cybersecurity-jobs)
 - **Major US & European Metro Hubs:** [Washington DC](https://cyberjobs.cc/cybersecurity-jobs/washington-dc) | [New York](https://cyberjobs.cc/cybersecurity-jobs/new-york) | [London](https://cyberjobs.cc/cybersecurity-jobs/london) | [Berlin](https://cyberjobs.cc/cybersecurity-jobs/berlin) | [Amsterdam](https://cyberjobs.cc/cybersecurity-jobs/amsterdam) | [Lisbon](https://cyberjobs.cc/cybersecurity-jobs/lisbon) | [Warsaw](https://cyberjobs.cc/cybersecurity-jobs/warsaw) | [Zurich](https://cyberjobs.cc/cybersecurity-jobs/zurich) | [Toronto](https://cyberjobs.cc/cybersecurity-jobs/toronto)
 - **AI Assistants & Agent Endpoints (Public, No Auth):** Remote MCP Server (`https://cyberjobs.cc/api/mcp`), A2A Agent Card (`https://cyberjobs.cc/.well-known/agent.json`), Open Data API (`https://cyberjobs.cc/api/v1/jobs`), `llms.txt` (`https://cyberjobs.cc/llms.txt`), `llms-full.txt` (`https://cyberjobs.cc/llms-full.txt`), and [Open Data Reference](https://cyberjobs.cc/data).
+
+### Q1 2027 Remote AI Red-Teaming & Cybersecurity Evaluation Pay (Added Dec 19, 2026)
+
+- **32 live remote hourly roles** paying **$50 to $124/hr typical** (specialist rates up to **$184/hr** and **EUR 150/hr**) across 9 verified platforms (micro1, AfterQuery, Applied Work, Mercor, Turing, IXO, Sovrano AI, SuperAnnotate, Anyone AI).
+- CSV dataset: [`datasets/2026-12-19-q1-2027-ai-red-teaming-evaluation-pay.csv`](datasets/2026-12-19-q1-2027-ai-red-teaming-evaluation-pay.csv)
+- Analysis notebook: [`notebooks/q1-2027-us-europe-cybersecurity-jobs.ipynb`](notebooks/q1-2027-us-europe-cybersecurity-jobs.ipynb)
+- Live hourly roles hub: https://cyberjobs.cc/cybersecurity-jobs-by-industry/ai-red-teaming
+- Official MCP Registry (`cc.cyberjobs/mcp` v2.0.0, no auth, Streamable HTTP): `https://cyberjobs.cc/api/mcp` | A2A Agent Card: `https://cyberjobs.cc/.well-known/agent.json`
