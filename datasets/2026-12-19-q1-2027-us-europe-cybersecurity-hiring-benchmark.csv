@@ -1,0 +1,31 @@
+dimension,key,label,open_roles,us_or_employers,europe_or_remote,priced_roles,p25_usd,median_usd,p75_usd,live_url
+country,US,"United States",2066,470,871,1470,153500,193500,232725,https://cyberjobs.cc/countries/united-states?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,GB,"United Kingdom",377,134,156,18,144599,186150,204512,https://cyberjobs.cc/countries/united-kingdom?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,CA,"Canada",213,103,147,45,162000,195000,225000,https://cyberjobs.cc/countries/canada?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,FR,"France",181,59,78,5,150000,205350,215466,https://cyberjobs.cc/countries/france?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,ES,"Spain",170,80,114,10,128125,145500,176850,https://cyberjobs.cc/countries/spain?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,DE,"Germany",133,71,103,4,134649,146850,166367,https://cyberjobs.cc/countries/germany?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,PL,"Poland",129,72,92,4,134649,146850,166367,https://cyberjobs.cc/countries/poland?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,PT,"Portugal",117,51,62,5,150000,186500,202000,https://cyberjobs.cc/countries/portugal?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,IE,"Ireland",101,56,72,5,150000,205350,215466,https://cyberjobs.cc/countries/ireland?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,CZ,"Czechia",88,41,61,3,128750,150000,182733,https://cyberjobs.cc/countries/czechia?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,BE,"Belgium",86,43,65,4,101669,128750,166367,https://cyberjobs.cc/cybersecurity-jobs/brussels?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,SE,"Sweden",84,39,63,3,128750,150000,182733,https://cyberjobs.cc/countries/sweden?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,RO,"Romania",84,41,71,3,128750,150000,182733,https://cyberjobs.cc/countries/romania?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,NL,"Netherlands",78,43,69,5,115000,143699,150000,https://cyberjobs.cc/countries/netherlands?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,IT,"Italy",74,42,63,4,134649,146850,166367,https://cyberjobs.cc/cybersecurity-jobs/europe?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,CH,"Switzerland",69,33,52,3,146850,150000,182733,https://cyberjobs.cc/countries/switzerland?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,FI,"Finland",63,33,59,3,128750,150000,182733,https://cyberjobs.cc/cybersecurity-jobs/europe?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,DK,"Denmark",63,35,59,3,128750,150000,182733,https://cyberjobs.cc/cybersecurity-jobs/europe?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,AT,"Austria",61,34,56,5,107500,125580,150000,https://cyberjobs.cc/cybersecurity-jobs/europe?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+country,NO,"Norway",50,25,48,2,166367,182733,199100,https://cyberjobs.cc/cybersecurity-jobs/europe?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+specialty,security-engineering,"Security Engineering",895,537,170,409,160000,202500,240000,https://cyberjobs.cc/roles/security-engineering?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+specialty,security-operations,"Security Operations (SOC / DFIR)",517,250,119,158,130125,164000,206500,https://cyberjobs.cc/roles/security-operations?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+specialty,security-architecture,"Security Architecture",448,192,155,123,156200,199342,237500,https://cyberjobs.cc/roles/security-architecture?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+specialty,governance-risk-compliance,"Governance, Risk & Compliance (GRC)",443,252,123,193,137500,164320,205500,https://cyberjobs.cc/roles/governance-risk-compliance?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+specialty,security-leadership,"Security Leadership (CISO / Director)",407,255,83,171,195000,232500,272000,https://cyberjobs.cc/roles/security-leadership?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+specialty,application-security,"Application Security (AppSec)",380,214,85,167,164500,202500,236250,https://cyberjobs.cc/roles/application-security?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+specialty,offensive-security,"Offensive Security & Pentesting",260,140,62,89,150000,187500,217500,https://cyberjobs.cc/roles/offensive-security?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+specialty,identity-access,"Identity & Access Management (IAM)",170,98,39,65,160000,200000,230500,https://cyberjobs.cc/roles/identity-access?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+specialty,cloud-security,"Cloud Security",142,81,29,58,161250,188500,229375,https://cyberjobs.cc/roles/cloud-security?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
+specialty,threat-intelligence,"Threat Intelligence",105,47,26,37,145000,184000,225000,https://cyberjobs.cc/roles/threat-intelligence?utm_source=github-open-data&utm_medium=csv&utm_campaign=q1-2027-us-eu
