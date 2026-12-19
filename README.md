@@ -4,6 +4,12 @@ Published by **[CyberJobs.cc](https://cyberjobs.cc/?utm_source=github&utm_medium
 
 Live empirical benchmarks computed directly from **3,778 open cybersecurity roles** across **759 direct employer hiring boards** (1,561 roles with employer-stated annual base compensation in USD; 3,775 full role descriptions parsed; 7,117 registered security professionals on CyberJobs.cc).
 
+
+## Q1 2027 US & European Snapshot (December 19, 2026)
+
+- **Latest live dataset (Dec 19, 2026):** **3,767 open cybersecurity roles** (**2,066 US**, **891 Europe & UK**, **213 Canada**; 1,470 US roles with employer-stated base pay).
+- **Report & CSV:** [Q1 2027 US & Europe Benchmark Report (MD)](reports/2026-12-19-q1-2027-us-europe-cybersecurity-hiring-benchmark.md) | [Q1 2027 US & Europe CSV](datasets/2026-12-19-q1-2027-us-europe-cybersecurity-hiring-benchmark.csv) | [Europe Live Hub](https://cyberjobs.cc/cybersecurity-jobs/europe?utm_source=github-open-data&utm_medium=report&utm_campaign=q1-2027-us-eu) | [US Live Hub](https://cyberjobs.cc/countries/united-states?utm_source=github-open-data&utm_medium=report&utm_campaign=q1-2027-us-eu).
+
 ## Key Findings (December 2026 Snapshot)
 
 - **Market-wide stated annual base salary (USD):** Median **$192,000** | P25 **$152,500** | P75 **$230,100** | P90 **$275,000** (top stated base: $675,000).
