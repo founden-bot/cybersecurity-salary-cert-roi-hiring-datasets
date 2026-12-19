@@ -8,7 +8,7 @@ Live empirical benchmarks computed directly from **3,778 open cybersecurity role
 ## Q1 2027 US & European Snapshot (December 19, 2026)
 
 - **Latest live dataset (Dec 19, 2026):** **3,767 open cybersecurity roles** (**2,066 US**, **891 Europe & UK**, **213 Canada**; 1,470 US roles with employer-stated base pay).
-- **Report & CSV:** [Q1 2027 US & Europe Benchmark Report (MD)](reports/2026-12-19-q1-2027-us-europe-cybersecurity-hiring-benchmark.md) | [Q1 2027 US & Europe CSV](datasets/2026-12-19-q1-2027-us-europe-cybersecurity-hiring-benchmark.csv) | [Europe Live Hub](https://cyberjobs.cc/cybersecurity-jobs/europe?utm_source=github-open-data&utm_medium=report&utm_campaign=q1-2027-us-eu) | [US Live Hub](https://cyberjobs.cc/countries/united-states?utm_source=github-open-data&utm_medium=report&utm_campaign=q1-2027-us-eu).
+- **Report & CSV:** [Q1 2027 US & Europe Benchmark PDF](reports/cyberjobs-q1-2027-us-europe-hiring-benchmark.pdf) | [Report (MD)](reports/2026-12-19-q1-2027-us-europe-cybersecurity-hiring-benchmark.md) | [Q1 2027 US & Europe CSV](datasets/2026-12-19-q1-2027-us-europe-cybersecurity-hiring-benchmark.csv) | [Europe Live Hub](https://cyberjobs.cc/cybersecurity-jobs/europe?utm_source=github-open-data&utm_medium=report&utm_campaign=q1-2027-us-eu) | [US Live Hub](https://cyberjobs.cc/countries/united-states?utm_source=github-open-data&utm_medium=report&utm_campaign=q1-2027-us-eu).
 
 ## Key Findings (December 2026 Snapshot)
 
