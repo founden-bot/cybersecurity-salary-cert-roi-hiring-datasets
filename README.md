@@ -86,3 +86,14 @@ Direct canonical pages and machine-readable endpoints updated continuously from 
 - Analysis notebook: [`notebooks/q1-2027-us-europe-cybersecurity-jobs.ipynb`](notebooks/q1-2027-us-europe-cybersecurity-jobs.ipynb)
 - Live hourly roles hub: https://cyberjobs.cc/cybersecurity-jobs-by-industry/ai-red-teaming
 - Official MCP Registry (`cc.cyberjobs/mcp` v2.0.0, no auth, Streamable HTTP): `https://cyberjobs.cc/api/mcp` | A2A JSON-RPC Endpoint: `https://cyberjobs.cc/api/a2a` | A2A Agent Card: `https://cyberjobs.cc/.well-known/agent-card.json`
+
+### Native-Language European Hubs, Meta Muse (Poppy 1.0) & Direct-Apply Syndication (Added Dec 22, 2026)
+
+- **Native-language European cybersecurity hubs (9 routes):**
+  - Germany & Switzerland (DE): https://cyberjobs.cc/de | https://cyberjobs.cc/de/ki-sicherheit-jobs | https://cyberjobs.cc/de/schweiz
+  - France (FR): https://cyberjobs.cc/fr | https://cyberjobs.cc/fr/emplois-securite-ia
+  - Netherlands (NL): https://cyberjobs.cc/nl | https://cyberjobs.cc/nl/ai-security-vacatures
+  - Spain (ES): https://cyberjobs.cc/es | https://cyberjobs.cc/es/empleo-seguridad-ia
+- **33 live remote AI red-teaming, CTF, TryHackMe & Security Onion hourly roles ($50–$184/hr US & up to EUR 150/hr Europe):** https://cyberjobs.cc/cybersecurity-jobs-by-industry/ai-red-teaming
+- **Personal Agent Protocol 1.0 (Meta Muse):** `https://cyberjobs.cc/.well-known/poppy.json` | Tasks manifest: `https://cyberjobs.cc/api/poppy/tasks`
+- **Direct-apply XML job syndication feeds (for job aggregators):** `https://cyberjobs.cc/feeds/jooble.xml` | `https://cyberjobs.cc/feeds/jobsora.xml` | `https://cyberjobs.cc/feeds/jobs.xml?apply=direct`
