@@ -5,6 +5,11 @@ Published by **[CyberJobs.cc](https://cyberjobs.cc/?utm_source=github&utm_medium
 Live empirical benchmarks computed directly from **3,778 open cybersecurity roles** across **759 direct employer hiring boards** (1,561 roles with employer-stated annual base compensation in USD; 3,775 full role descriptions parsed; 7,117 registered security professionals on CyberJobs.cc).
 
 
+## Hourly Offensive-Security, CVE & AI Red-Teaming Programs for Bug Bounty Hunters (December 25, 2026)
+
+- **Live snapshot (Dec 25, 2026):** **33 open remote roles** across **9 active evaluation networks** (**$23 to $184/hr USD**, plus **$400/task** on Mercor and up to **EUR 150/hr** waitlist on Sovrano AI).
+- **Dataset & Report:** [Bug Bounty Hourly Programs CSV](datasets/2026-12-25-bug-bounty-hourly-ai-red-teaming-programs.csv) | [Full Screen & Pay Breakdown (MD)](docs/bug-bounty-hourly-offensive-security-programs-2026-12.md) | [Live Interactive Directory on CyberJobs.cc](https://cyberjobs.cc/bug-bounty-hunters?utm_source=github&utm_medium=open-data&utm_campaign=bug-bounty-hunters).
+
 ## Q1 2027 US & European Snapshot (December 19, 2026)
 
 - **Latest live dataset (Dec 19, 2026):** **3,767 open cybersecurity roles** (**2,066 US**, **891 Europe & UK**, **213 Canada**; 1,470 US roles with employer-stated base pay).
