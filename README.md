@@ -5,6 +5,14 @@ Published by **[CyberJobs.cc](https://cyberjobs.cc/?utm_source=github&utm_medium
 Live empirical benchmarks computed directly from **3,778 open cybersecurity roles** across **759 direct employer hiring boards** (1,561 roles with employer-stated annual base compensation in USD; 3,775 full role descriptions parsed; 7,117 registered security professionals on CyberJobs.cc).
 
 
+
+### 2026-12-25: AI Red-Teaming, Adversarial-ML & Remote Offensive Security Contracts (40 Live Roles, 10 Programs)
+- **Interactive hub (refreshed hourly):** [cyberjobs.cc/cybersecurity-jobs-by-industry/ai-red-teaming](https://cyberjobs.cc/cybersecurity-jobs-by-industry/ai-red-teaming)
+- **CSV dataset:** [`datasets/2026-12-25-ai-red-teaming-llm-security-evaluation-contracts.csv`](datasets/2026-12-25-ai-red-teaming-llm-security-evaluation-contracts.csv)
+- **Program screen & payout guide:** [`docs/ai-red-teaming-llm-security-evaluation-contracts-2026-12.md`](docs/ai-red-teaming-llm-security-evaluation-contracts-2026-12.md)
+- **Hugging Face Dataset & Space:** [cyberjobs/ai-red-teaming-llm-security-jobs](https://huggingface.co/datasets/cyberjobs/ai-red-teaming-llm-security-jobs) · [cyberjobs/security-jobs](https://huggingface.co/spaces/cyberjobs/security-jobs)
+- **Kaggle Dataset:** [cyberjobscc/ai-red-teaming-llm-security-jobs](https://www.kaggle.com/datasets/cyberjobscc/ai-red-teaming-llm-security-jobs)
+
 ## Hourly Offensive-Security, CVE & AI Red-Teaming Programs for Bug Bounty Hunters (December 25, 2026)
 
 - **Live snapshot (Dec 25, 2026):** **33 open remote roles** across **9 active evaluation networks** (**$23 to $184/hr USD**, plus **$400/task** on Mercor and up to **EUR 150/hr** waitlist on Sovrano AI).
