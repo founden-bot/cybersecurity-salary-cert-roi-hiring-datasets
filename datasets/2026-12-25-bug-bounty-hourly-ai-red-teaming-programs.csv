@@ -1,0 +1,34 @@
+program,platform_slug,role_title,specialty,hunter_track,stated_pay,region_eligibility,waitlist_only,observed_date
+Mercor,mercor,"Cybersecurity & Reverse Engineering (Must own MacBook)",offensive-security,cve-exploit,"$40-$140/hr","Global remote (with country exclusions)",no,2026-12-25
+Mercor,mercor,"Cyber Engineer (3+ Years Experience)",application-security,web-appsec,"$400 per task","Global remote (with country exclusions)",no,2026-12-25
+Mercor,mercor,"Security Researcher",application-security,web-appsec,"$85/hr","Global remote (with country exclusions)",no,2026-12-25
+Mercor,mercor,"AWS Serverless & Infrastructure-as-Code Task Auditor",cloud-security,web-appsec,"$70-$90/hr","Remote (US only)",no,2026-12-25
+Mercor,mercor,"CVE Vulnerability Expert",offensive-security,cve-exploit,"$70-$90/hr","Remote (US only)",no,2026-12-25
+Mercor,mercor,"Responsible AI / Security Specialist",offensive-security,ai-redteam,"$90-$140/hr","Remote (US only)",no,2026-12-25
+micro1,micro1,"Cybersecurity Expert",security-engineering,web-appsec,"$60-$120/hr","Global remote (with country exclusions)",no,2026-12-25
+micro1,micro1,"Cybersecurity Challenge Expert (TryHackMe)",offensive-security,ctf-re,"$60-$120/hr","Global remote (with country exclusions)",no,2026-12-25
+micro1,micro1,"Member of Technical Staff, Vulnerability Researcher",offensive-security,cve-exploit,"$150000-$200000/year","Remote (US only)",no,2026-12-25
+micro1,micro1,"Cryptanalysis Expert",offensive-security,ctf-re,"Confirmed before start","Global remote (with country exclusions)",no,2026-12-25
+Anyone AI,anyone-ai,"Application Security Engineer – CVE & Vulnerability Research",offensive-security,cve-exploit,"$65 per hour","Remote (LatAm; Spain & Portugal)",no,2026-12-25
+Sovrano AI,sovrano-ai,"Cybersecurity Expert",security-architecture,web-appsec,"up to €150/hr","Remote (EU; UK; US & Canada)",yes,2026-12-25
+SuperAnnotate,superannotate,"Red-Teaming Quality Assurance Lead (QAL)",offensive-security,ai-redteam,"up to $100/hr","Remote (US only)",no,2026-12-25
+Turing,turing,"Cybersecurity Expert",threat-intelligence,web-appsec,"Confirmed before start","Global remote (with country exclusions)",no,2026-12-25
+Turing,turing,"Senior Cybersecurity Expert",threat-intelligence,web-appsec,"Confirmed before start","Global remote (with country exclusions)",no,2026-12-25
+Applied Work,appliedwork,"Software Security Engineer",application-security,web-appsec,"Confirmed before start","Global remote",no,2026-12-25
+Applied Work,appliedwork,"Cybersecurity Expert, AI Red Teaming",offensive-security,web-appsec,"Confirmed before start","Remote (LatAm; India; Africa & SE Asia)",no,2026-12-25
+Applied Work,appliedwork,"Principal Cybersecurity Expert (US)",security-architecture,web-appsec,"Confirmed before start","Remote (US only)",no,2026-12-25
+Applied Work,appliedwork,"Senior AI Security Engineer, LLM Vulnerability",offensive-security,cve-exploit,"Confirmed before start","Global remote",no,2026-12-25
+Applied Work,appliedwork,"Senior Cybersecurity Expert (US)",offensive-security,web-appsec,"Confirmed before start","Remote (US only)",no,2026-12-25
+Applied Work,appliedwork,"Cybersecurity Expert (Junior to Mid-Level, US)",security-engineering,web-appsec,"Confirmed before start","Remote (US only)",no,2026-12-25
+IXO,ixo,"Cloud Engineer",cloud-security,web-appsec,"$90 - $174/hr","Global remote (with country exclusions)",no,2026-12-25
+IXO,ixo,"Security Onion Specialist",security-operations,web-appsec,"$95 - $184/hr","Global remote (with country exclusions)",no,2026-12-25
+AfterQuery,afterquery,"Information Security Analyst Expert",security-operations,web-appsec,"$113/hr","Global remote (with country exclusions)",no,2026-12-25
+AfterQuery,afterquery,"Cloud Engineer Expert",cloud-security,web-appsec,"$125/hr","Global remote (with country exclusions)",no,2026-12-25
+AfterQuery,afterquery,"Security Engineer — Cryptanalysis / Reverse Engineering",security-engineering,ctf-re,"$135/hr","Global remote (with country exclusions)",no,2026-12-25
+AfterQuery,afterquery,"Application Security Engineer / Penetration Tester",application-security,web-appsec,"$23/hr","Global remote (with country exclusions)",no,2026-12-25
+AfterQuery,afterquery,"Cybersecurity Expert",offensive-security,web-appsec,"$75/hr","Global remote (with country exclusions)",no,2026-12-25
+AfterQuery,afterquery,"Vulnerability Researcher / CTF Player",offensive-security,cve-exploit,"$23/hr","Global remote (with country exclusions)",no,2026-12-25
+AfterQuery,afterquery,"Backend Engineer, Security Ownership",security-engineering,web-appsec,"$23/hr","Global remote (with country exclusions)",no,2026-12-25
+AfterQuery,afterquery,"Fenrir Security Researcher",offensive-security,cve-exploit,"$100/hr","Global remote (with country exclusions)",no,2026-12-25
+AfterQuery,afterquery,"Security Researcher (Research Coding Tasks)",offensive-security,web-appsec,"$50/hr","Global remote (with country exclusions)",no,2026-12-25
+AfterQuery,afterquery,"Applied Cryptography Researcher (Research Coding Tasks)",security-engineering,ctf-re,"$50/hr","Global remote (with country exclusions)",no,2026-12-25
