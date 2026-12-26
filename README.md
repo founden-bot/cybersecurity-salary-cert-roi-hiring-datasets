@@ -6,6 +6,27 @@ Live empirical benchmarks computed directly from **3,778 open cybersecurity role
 
 
 
+## 2026-12-26: Primary-Source 2027 Cybersecurity Compensation & Certification-Demand Dataset
+
+- **Live Primary-Source Dataset Hub (CC BY 4.0, refreshed every 3 hours):** [cyberjobs.cc/datasets/2027-cybersecurity-compensation-and-certifications](https://cyberjobs.cc/datasets/2027-cybersecurity-compensation-and-certifications)
+- **Interactive 2027 Certification ROI & Salary Calculator (with shareable peer benchmark cards):** [cyberjobs.cc/cybersecurity-certification-roi-calculator](https://cyberjobs.cc/cybersecurity-certification-roi-calculator)
+- **Keyless HTTPS Endpoints (CORS enabled):** [2027-compensation.json](https://cyberjobs.cc/2027-compensation.json) | [2027-compensation.csv](https://cyberjobs.cc/2027-compensation.csv) | [certifications.json](https://cyberjobs.cc/certifications.json) | [certifications.csv](https://cyberjobs.cc/certifications.csv)
+- **MCP & A2A Read-Only Agent Interfaces:** `https://cyberjobs.cc/api/mcp` (`get_certification_demand`, `get_certification_roi`, `get_cybersecurity_salaries`, `search_cybersecurity_jobs`) | `https://cyberjobs.cc/api/a2a` | [Agent Card](https://cyberjobs.cc/.well-known/agent.json)
+- **Repository Snapshots (2026-12-26):** [2027 Compensation CSV](datasets/2026-12-26-2027-cybersecurity-compensation.csv) | [2027 Certifications CSV](datasets/2026-12-26-2027-cybersecurity-certifications.csv) | [Unified JSON](datasets/2026-12-26-2027-cybersecurity-compensation.json)
+
+Measured **2026-12-26** across **7,353 live security openings** at **2,120 hiring employers** (board median **$172k/yr**; **3,033 postings** name a certification; **337** reference DoD 8140/8570; **693** AI Security & LLM Red-Teaming roles at **$198k/yr** median).
+
+| Certification | Issuer | Open Postings (Share) | Live Median (USD/yr) | 2027 Exam Fee | Live Roles |
+|---|---|---:|---:|---:|---|
+| CISSP | ISC2 | 1,995 (27.1%) | $165k/yr | $749 | [Live roles](https://cyberjobs.cc/cybersecurity-certifications/cissp) |
+| GIAC certifications (GSEC, GCIH, GPEN and others) | GIAC | 1,220 (16.6%) | $156k/yr | Varies | [Live roles](https://cyberjobs.cc/cybersecurity-certifications/giac) |
+| CISM | ISACA | 909 (12.4%) | $166k/yr | $575 | [Live roles](https://cyberjobs.cc/cybersecurity-certifications/cism) |
+| CompTIA Security+ | CompTIA | 740 (10.1%) | $140k/yr | $404 | [Live roles](https://cyberjobs.cc/cybersecurity-certifications/security-plus) |
+| OSCP | OffSec | 525 (7.1%) | $170k/yr | $1749 | [Live roles](https://cyberjobs.cc/cybersecurity-certifications/oscp) |
+| CCSP | ISC2 | 488 (6.6%) | $169k/yr | $599 | [Live roles](https://cyberjobs.cc/cybersecurity-certifications/ccsp) |
+| CISA (Certified Information Systems Auditor) | ISACA | 450 (6.1%) | $158k/yr | $575 | [Live roles](https://cyberjobs.cc/cybersecurity-certifications/cisa) |
+| CEH (Certified Ethical Hacker) | EC-Council | 324 (4.4%) | $154k/yr | Varies | [Live roles](https://cyberjobs.cc/cybersecurity-certifications/ceh) |
+
 ### 2026-12-25: AI Red-Teaming, Adversarial-ML & Remote Offensive Security Contracts (40 Live Roles, 10 Programs)
 - **Interactive hub (refreshed hourly):** [cyberjobs.cc/cybersecurity-jobs-by-industry/ai-red-teaming](https://cyberjobs.cc/cybersecurity-jobs-by-industry/ai-red-teaming)
 - **CSV dataset:** [`datasets/2026-12-25-ai-red-teaming-llm-security-evaluation-contracts.csv`](datasets/2026-12-25-ai-red-teaming-llm-security-evaluation-contracts.csv)
