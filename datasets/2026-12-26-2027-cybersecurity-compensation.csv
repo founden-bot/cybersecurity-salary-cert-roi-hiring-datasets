@@ -1,0 +1,54 @@
+dimension,segment_key,segment_label,median_usd_per_year,typical_low_usd_per_year,typical_high_usd_per_year,open_postings,distinct_ranges_counted,employers_count,share_of_board_pct,exam_fee_usd_2027,source_url,measured_on
+specialty,security-operations,Security Operations & Incident Response,146000,118000,270000,1095,451,104,,,https://cyberjobs.cc/roles/security-operations,2026-12-26
+specialty,security-engineering,Security Engineering,178000,144000,306000,1829,981,168,,,https://cyberjobs.cc/roles/security-engineering,2026-12-26
+specialty,cloud-security,Cloud Security,176000,150000,297000,277,141,51,,,https://cyberjobs.cc/roles/cloud-security,2026-12-26
+specialty,application-security,Application & Product Security,180000,147000,312000,740,361,131,,,https://cyberjobs.cc/roles/application-security,2026-12-26
+specialty,identity-access,Identity & Access Management,160000,139000,278000,356,156,55,,,https://cyberjobs.cc/roles/identity-access,2026-12-26
+specialty,offensive-security,Penetration Testing & Red Team,167000,140000,299000,393,170,51,,,https://cyberjobs.cc/roles/offensive-security,2026-12-26
+specialty,threat-intelligence,Threat Intelligence & Security Research,158000,130000,278000,173,70,25,,,https://cyberjobs.cc/roles/threat-intelligence,2026-12-26
+specialty,governance-risk-compliance,"Governance, Risk & Compliance (GRC)",150000,120000,264000,941,459,104,,,https://cyberjobs.cc/roles/governance-risk-compliance,2026-12-26
+specialty,security-architecture,Security Architecture & Consulting,190000,154000,307000,669,217,72,,,https://cyberjobs.cc/roles/security-architecture,2026-12-26
+specialty,security-leadership,Security Leadership,211000,172000,351000,880,434,120,,,https://cyberjobs.cc/roles/security-leadership,2026-12-26
+certification,cissp,CISSP,165000,139000,275000,1995,1027,896,27.1,749,https://cyberjobs.cc/cybersecurity-certifications/cissp,2026-12-26
+certification,giac,"GIAC certifications (GSEC, GCIH, GPEN and others)",156000,133000,268000,1220,653,572,16.6,,https://cyberjobs.cc/cybersecurity-certifications/giac,2026-12-26
+certification,cism,CISM,166000,140000,290000,909,450,521,12.4,575,https://cyberjobs.cc/cybersecurity-certifications/cism,2026-12-26
+certification,security-plus,CompTIA Security+,140000,116000,244000,740,413,404,10.1,404,https://cyberjobs.cc/cybersecurity-certifications/security-plus,2026-12-26
+certification,oscp,OSCP,170000,141000,294000,525,221,358,7.1,1749,https://cyberjobs.cc/cybersecurity-certifications/oscp,2026-12-26
+certification,ccsp,CCSP,169000,145000,267000,488,236,318,6.6,599,https://cyberjobs.cc/cybersecurity-certifications/ccsp,2026-12-26
+certification,cisa,CISA (Certified Information Systems Auditor),158000,134000,290000,450,214,308,6.1,575,https://cyberjobs.cc/cybersecurity-certifications/cisa,2026-12-26
+certification,ceh,CEH (Certified Ethical Hacker),154000,129000,270000,324,157,178,4.4,,https://cyberjobs.cc/cybersecurity-certifications/ceh,2026-12-26
+certification,crisc,CRISC,175000,149000,293000,296,131,220,4,575,https://cyberjobs.cc/cybersecurity-certifications/crisc,2026-12-26
+certification,aws-security,AWS certifications,168000,142000,256000,295,144,220,4,300,https://cyberjobs.cc/cybersecurity-certifications/aws-security,2026-12-26
+certification,offsec-advanced,"OffSec advanced certifications (OSEP, OSWE, OSED, OSCE3)",169000,140000,294000,245,115,183,3.3,,https://cyberjobs.cc/cybersecurity-certifications/offsec-advanced,2026-12-26
+certification,cysa,CompTIA CySA+,136000,117000,225000,241,121,140,3.3,404,https://cyberjobs.cc/cybersecurity-certifications/cysa,2026-12-26
+certification,azure-security,"Microsoft security certifications (SC-200, SC-300, SC-100, SC-500 and the retired AZ-500)",140000,120000,220000,195,63,142,2.7,165,https://cyberjobs.cc/cybersecurity-certifications/azure-security,2026-12-26
+certification,ccna,Cisco CCNA or CCNP,156000,134000,251000,163,77,104,2.2,,https://cyberjobs.cc/cybersecurity-certifications/ccna,2026-12-26
+certification,casp,CompTIA SecurityX (CASP+),156000,131000,248000,150,106,62,2,404,https://cyberjobs.cc/cybersecurity-certifications/casp,2026-12-26
+certification,iso27001,ISO 27001 Lead Auditor or Lead Implementer,170000,147000,295000,138,33,124,1.9,,https://cyberjobs.cc/cybersecurity-certifications/iso27001,2026-12-26
+certification,sscp,SSCP,124000,111000,203000,95,49,62,1.3,,https://cyberjobs.cc/cybersecurity-certifications/sscp,2026-12-26
+certification,cks,CKS (Certified Kubernetes Security Specialist),175000,157000,271000,76,32,63,1,445,https://cyberjobs.cc/cybersecurity-certifications/cks,2026-12-26
+certification,crto,CRTO,158000,129000,271000,74,28,55,1,,https://cyberjobs.cc/cybersecurity-certifications/crto,2026-12-26
+certification,cipp,CIPP (privacy),158000,131000,273000,71,35,64,1,,https://cyberjobs.cc/cybersecurity-certifications/cipp,2026-12-26
+certification,cgrc,CGRC (formerly CAP),158000,143000,257000,64,37,51,0.9,,https://cyberjobs.cc/cybersecurity-certifications/cgrc,2026-12-26
+certification,gcp-security,Google Cloud Professional Cloud Security Engineer,173000,155000,301000,55,26,44,0.7,200,https://cyberjobs.cc/cybersecurity-certifications/gcp-security,2026-12-26
+certification,network-plus,CompTIA Network+,130000,107000,264000,48,21,38,0.7,,https://cyberjobs.cc/cybersecurity-certifications/network-plus,2026-12-26
+certification,ccsk,CCSK,163000,141000,250000,47,22,36,0.6,,https://cyberjobs.cc/cybersecurity-certifications/ccsk,2026-12-26
+certification,pci,PCI QSA or ISA,165000,142000,223000,32,10,23,0.4,,https://cyberjobs.cc/cybersecurity-certifications/pci,2026-12-26
+certification,pentest-plus,CompTIA PenTest+,134000,121000,193000,31,15,24,0.4,404,https://cyberjobs.cc/cybersecurity-certifications/pentest-plus,2026-12-26
+certification,pnpt,PNPT,130000,116000,190000,30,11,26,0.4,499,https://cyberjobs.cc/cybersecurity-certifications/pnpt,2026-12-26
+certification,ejpt,eJPT and eCPPT,,,,17,0,15,0.2,,https://cyberjobs.cc/cybersecurity-certifications/ejpt,2026-12-26
+clearance,ts-sci-poly,TS/SCI with polygraph,160000,141000,277000,200,149,,,,https://cyberjobs.cc/cleared-cybersecurity-jobs/ts-sci-poly,2026-12-26
+clearance,ts-sci,TS/SCI,153000,126000,262000,391,285,,,,https://cyberjobs.cc/cleared-cybersecurity-jobs/ts-sci,2026-12-26
+clearance,top-secret,Top Secret,150000,126000,241000,153,128,,,,https://cyberjobs.cc/cleared-cybersecurity-jobs/top-secret,2026-12-26
+clearance,secret,Secret,141000,122000,225000,227,179,,,,https://cyberjobs.cc/cleared-cybersecurity-jobs/secret,2026-12-26
+clearance,public-trust,Public Trust,125000,109000,255000,60,37,,,,https://cyberjobs.cc/cleared-cybersecurity-jobs/public-trust,2026-12-26
+clearance,unstated,"Clearance named, level not stated",158000,135000,263000,309,103,,,,https://cyberjobs.cc/cleared-cybersecurity-jobs,2026-12-26
+ai_security,ai-security-llm-red-teaming,AI Security & LLM Red-Teaming,198000,161000,325000,693,348,,,,https://cyberjobs.cc/ai-security-jobs,2026-12-26
+regional_market,US,United States,,,,4614,,,,,https://cyberjobs.cc/countries/united-states,2026-12-26
+regional_market,GB,United Kingdom,,,,743,,,,,https://cyberjobs.cc/countries/united-kingdom,2026-12-26
+regional_market,CA,Canada,,,,469,,,,,https://cyberjobs.cc/countries/canada,2026-12-26
+regional_market,DE,Germany,,,,291,,,,,https://cyberjobs.cc/countries/germany,2026-12-26
+regional_market,FR,France,,,,372,,,,,https://cyberjobs.cc/countries/france,2026-12-26
+regional_market,IE,Ireland,,,,260,,,,,https://cyberjobs.cc/countries/ireland,2026-12-26
+regional_market,NL,Netherlands,,,,215,,,,,https://cyberjobs.cc/countries/netherlands,2026-12-26
+regional_market,CH,Switzerland,,,,172,,,,,https://cyberjobs.cc/countries/switzerland,2026-12-26
