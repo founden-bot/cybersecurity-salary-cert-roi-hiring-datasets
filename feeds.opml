@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<opml version="2.0">
+  <head>
+    <title>CyberJobs.cc Cybersecurity Job Feeds</title>
+    <dateCreated>Sat, 26 Dec 2026 06:32:39 GMT</dateCreated>
+    <docs>https://cyberjobs.cc/job-feed</docs>
+  </head>
+  <body>
+    <outline text="CyberJobs.cc Cybersecurity Jobs" title="CyberJobs.cc Cybersecurity Jobs">
+      <outline type="rss" text="CyberJobs.cc: All Cybersecurity Jobs" title="CyberJobs.cc: All Cybersecurity Jobs" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/" />
+      <outline type="rss" text="CyberJobs.cc: Remote Cybersecurity Jobs" title="CyberJobs.cc: Remote Cybersecurity Jobs" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?workplace=remote&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/remote-cybersecurity-jobs" />
+      <outline type="rss" text="CyberJobs.cc: US Cybersecurity Jobs" title="CyberJobs.cc: US Cybersecurity Jobs" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?country=us&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/countries/united-states" />
+      <outline type="rss" text="CyberJobs.cc: UK Cybersecurity Jobs" title="CyberJobs.cc: UK Cybersecurity Jobs" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?country=gb&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/countries/united-kingdom" />
+      <outline type="rss" text="CyberJobs.cc: Career &amp; Market Guides" title="CyberJobs.cc: Career &amp; Market Guides" xmlUrl="https://cyberjobs.cc/feeds/guides.xml" htmlUrl="https://cyberjobs.cc/learn" />
+      <outline type="rss" text="CyberJobs.cc: Security Operations &amp; Incident Response" title="CyberJobs.cc: Security Operations &amp; Incident Response" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?specialty=security-operations&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/roles/security-operations" />
+      <outline type="rss" text="CyberJobs.cc: Security Engineering" title="CyberJobs.cc: Security Engineering" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?specialty=security-engineering&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/roles/security-engineering" />
+      <outline type="rss" text="CyberJobs.cc: Cloud Security" title="CyberJobs.cc: Cloud Security" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?specialty=cloud-security&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/roles/cloud-security" />
+      <outline type="rss" text="CyberJobs.cc: Application &amp; Product Security" title="CyberJobs.cc: Application &amp; Product Security" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?specialty=application-security&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/roles/application-security" />
+      <outline type="rss" text="CyberJobs.cc: Identity &amp; Access Management" title="CyberJobs.cc: Identity &amp; Access Management" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?specialty=identity-access&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/roles/identity-access" />
+      <outline type="rss" text="CyberJobs.cc: Penetration Testing &amp; Red Team" title="CyberJobs.cc: Penetration Testing &amp; Red Team" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?specialty=offensive-security&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/roles/offensive-security" />
+      <outline type="rss" text="CyberJobs.cc: Threat Intelligence &amp; Security Research" title="CyberJobs.cc: Threat Intelligence &amp; Security Research" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?specialty=threat-intelligence&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/roles/threat-intelligence" />
+      <outline type="rss" text="CyberJobs.cc: Governance, Risk &amp; Compliance (GRC)" title="CyberJobs.cc: Governance, Risk &amp; Compliance (GRC)" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?specialty=governance-risk-compliance&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/roles/governance-risk-compliance" />
+      <outline type="rss" text="CyberJobs.cc: Security Architecture &amp; Consulting" title="CyberJobs.cc: Security Architecture &amp; Consulting" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?specialty=security-architecture&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/roles/security-architecture" />
+      <outline type="rss" text="CyberJobs.cc: Security Leadership" title="CyberJobs.cc: Security Leadership" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?specialty=security-leadership&amp;source=github-awesome-infosec-jobs" htmlUrl="https://cyberjobs.cc/roles/security-leadership" />
+    </outline>
+  </body>
+</opml>
