@@ -8,6 +8,8 @@ Maintained by [CyberJobs.cc](https://cyberjobs.cc/?utm_source=github-awesome-inf
 
 ## Live Cybersecurity Job Feeds (RSS 2.0, JSON Feed 1.1 & OPML 2.0)
 
+[Follow new openings by country and specialty](https://github.com/founden-bot/Cybersecurity-Jobs-US-Europe/tree/main/subscriptions) for security engineering, security operations or governance, risk and compliance. Copy an RSS link or import the three feeds together.
+
 Import all specialty feeds at once with [`feeds.opml`](./feeds.opml) (or live from [https://cyberjobs.cc/feeds/opml.xml](https://cyberjobs.cc/feeds/opml.xml?source=github-awesome-infosec-jobs)) into **Feedly, Inoreader, Miniflux, FreshRSS, or NetNewsWire**.
 
 | Feed | RSS 2.0 | JSON Feed 1.1 | Complete XML |
