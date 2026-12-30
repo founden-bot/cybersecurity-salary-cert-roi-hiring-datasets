@@ -51,9 +51,15 @@ Board-wide employer-stated median base salary: **$172,000/yr** (7,457 open roles
 | [Security Architecture & Consulting](https://cyberjobs.cc/roles/security-architecture?utm_source=github-awesome-infosec-jobs) | 673 | $192,000 | $154,000 to $307,000 | 219 | [RSS](https://cyberjobs.cc/feeds/rss.xml?specialty=security-architecture&source=github-awesome-infosec-jobs) / [JSON](https://cyberjobs.cc/feeds/jobs.json?specialty=security-architecture&source=github-awesome-infosec-jobs) |
 | [Security Leadership](https://cyberjobs.cc/roles/security-leadership?utm_source=github-awesome-infosec-jobs) | 904 | $211,000 | $173,000 to $350,000 | 443 | [RSS](https://cyberjobs.cc/feeds/rss.xml?specialty=security-leadership&source=github-awesome-infosec-jobs) / [JSON](https://cyberjobs.cc/feeds/jobs.json?specialty=security-leadership&source=github-awesome-infosec-jobs) |
 
-Interactive calculators:
+Interactive calculators & Q1 2027 practitioner tools:
+- [Q1 2027 SOC, Cloud Security & Cleared Hiring Benchmark](https://cyberjobs.cc/q1-2027-cybersecurity-hiring-benchmark?utm_source=github-awesome-infosec-jobs)
 - [2027 Cybersecurity Salary Calculator](https://cyberjobs.cc/cybersecurity-salary-calculator?utm_source=github-awesome-infosec-jobs)
 - [2027 Cybersecurity Certification ROI Calculator](https://cyberjobs.cc/cybersecurity-certification-roi-calculator?utm_source=github-awesome-infosec-jobs)
+- [Free Hands-On Security Skills Tests (SOC Triage, Cloud IAM, Code Review, Firewall)](https://cyberjobs.cc/cybersecurity-skills-test?utm_source=github-awesome-infosec-jobs)
+- [ISACA 2027 CPE Rule Changes (CISA, CISM, CRISC) & Free Renewal Tracker](https://cyberjobs.cc/cybersecurity-certification-renewal/isaca-2027?utm_source=github-awesome-infosec-jobs)
+- [Cybersecurity Certification Renewal Calculator & CPE Log](https://cyberjobs.cc/cybersecurity-certification-renewal?utm_source=github-awesome-infosec-jobs)
+- [Hourly Security Evaluation & AI Red-Teaming Roles for Bug Bounty Hunters](https://cyberjobs.cc/bug-bounty-hunters?utm_source=github-awesome-infosec-jobs)
+- [Cybersecurity Resume Writer (First Resume Free)](https://cyberjobs.cc/cybersecurity-resume-writer?utm_source=github-awesome-infosec-jobs)
 - [Full 2027 Compensation & Certification Dataset (CC BY 4.0)](https://cyberjobs.cc/datasets/2027-cybersecurity-compensation-and-certifications?utm_source=github-awesome-infosec-jobs)
 
 ---
