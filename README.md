@@ -145,3 +145,12 @@ Live JSON and CSV endpoints (updated every 3 hours, CC BY 4.0):
 
 Citation:
 > CyberJobs.cc. 2027 Cybersecurity Compensation & Certification-Demand Dataset. Measured from live employer ATS postings on 2026-12-26. https://cyberjobs.cc/datasets/2027-cybersecurity-compensation-and-certifications
+
+---
+
+## IT Support & Sysadmin to Cybersecurity (Live Transition Matcher)
+
+Moving from help desk, IT support, systems administration, or network administration into a first security role?
+
+- [IT-to-Security Role Matcher](https://cyberjobs.cc/cybersecurity-jobs-for-it-professionals?utm_source=github&utm_medium=repo&utm_campaign=it-to-security): tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endpoint patching, ticket triage, firewalls) to see open security postings that accept your experience today and the single missing skill that opens the most more.
+- [Twice-daily updated IT-to-Security job tracker (GitLab mirror)](https://gitlab.com/cyberjobs-cc/it-support-to-cybersecurity-jobs) and [GitHub tracker](https://github.com/founden-bot/IT-Support-to-Cybersecurity-Jobs).
