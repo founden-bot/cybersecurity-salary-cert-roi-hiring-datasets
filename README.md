@@ -51,3 +51,10 @@ Primary-source employer-stated cybersecurity compensation, certification demand,
 - **Interactive Salary Chart (Datawrapper):** [Q1 2027 Cybersecurity Median Salary by Specialty](https://datawrapper.dwcdn.net/sSWFF/2/)
 - **GitLab Mirror:** [gitlab.com/cyberjobs-cc/cyberjobs](https://gitlab.com/cyberjobs-cc/cyberjobs/-/blob/main/Q1-2027-CYBERSECURITY-SALARY-BENCHMARK.md)
 - **Telegraph Summary:** [Q1 2027 Cybersecurity Salary, Clearance & Certification Benchmark](https://telegra.ph/Q1-2027-Cybersecurity-Salary-Clearance--Certification-Benchmark-9278-Live-ATS-Roles-01-02)
+
+
+## Q1 2027 Interactive Lab Matcher & Employer Hiring Tools
+
+- **2027 Cybersecurity Lab, Exam-Prep & Training Matcher:** [https://cyberjobs.cc/cybersecurity-lab-matcher](https://cyberjobs.cc/cybersecurity-lab-matcher?src=github-datasets) (compares 17 hands-on labs, exam banks, courses, and cohorts by Q1 budget alongside live CloudSec $173k, OSCP $169k, and CISSP $162k medians).
+- **GRC, Compliance & IT Audit Roles + Compliance Tools:** [https://cyberjobs.cc/grc-compliance-jobs](https://cyberjobs.cc/grc-compliance-jobs?src=github-datasets).
+- **For Q1 Security Hiring Teams:** Sync open roles and reach **6,865 security professionals open to introductions** (816 US) via recurring monthly plans starting at $299/month at [https://cyberjobs.cc/employers#plans](https://cyberjobs.cc/employers?src=github-datasets#plans) and hiring-intent spreadsheets at [https://cyberjobs.cc/security-hiring-leads](https://cyberjobs.cc/security-hiring-leads?src=github-datasets).
