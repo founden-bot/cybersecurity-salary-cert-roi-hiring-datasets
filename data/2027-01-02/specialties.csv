@@ -1,0 +1,11 @@
+slug,specialty,open_roles,median_usd_yr,typical_low_usd_yr,typical_high_usd_yr,stated_salary_samples,hiring_employers,live_url
+security-engineering,Security Engineering,2230,173000,144000,300000,1213,168,https://cyberjobs.cc/pay/security-engineering
+security-operations,Security Operations & Incident Response,1394,143000,117000,253000,601,103,https://cyberjobs.cc/pay/security-operations
+governance-risk-compliance,"Governance, Risk & Compliance (GRC)",1289,147000,118000,252000,665,101,https://cyberjobs.cc/pay/governance-risk-compliance
+security-leadership,Security Leadership,1114,206000,169000,344000,568,121,https://cyberjobs.cc/pay/security-leadership
+application-security,Application & Product Security,891,181000,147000,302000,449,128,https://cyberjobs.cc/pay/application-security
+security-architecture,Security Architecture & Consulting,875,184000,152000,306000,309,74,https://cyberjobs.cc/pay/security-architecture
+identity-access,Identity & Access Management,471,155000,132000,275000,206,55,https://cyberjobs.cc/pay/identity-access
+offensive-security,Penetration Testing & Red Team,456,167000,140000,294000,210,48,https://cyberjobs.cc/pay/offensive-security
+cloud-security,Cloud Security,334,173000,152000,296000,168,56,https://cyberjobs.cc/pay/cloud-security
+threat-intelligence,Threat Intelligence & Security Research,224,156000,135000,278000,104,27,https://cyberjobs.cc/pay/threat-intelligence
