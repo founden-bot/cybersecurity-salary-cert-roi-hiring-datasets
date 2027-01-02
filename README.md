@@ -43,3 +43,10 @@ Primary-source employer-stated cybersecurity compensation, certification demand,
 - **Live JSON/CSV:** `https://cyberjobs.cc/2027-compensation.json` | `https://cyberjobs.cc/2027-compensation.csv` | `https://cyberjobs.cc/certifications.csv`
 - **Archived DOI (CC BY 4.0):** Zenodo `10.5281/zenodo.25413706`
 - **Full Q1 2027 Hiring Benchmark:** https://cyberjobs.cc/q1-2027-cybersecurity-hiring-benchmark
+
+## Permanent Archival DOI & Interactive Chart (January 2, 2027)
+
+- **Zenodo (CERN) Permanent DOI:** [10.5281/zenodo.25888622](https://doi.org/10.5281/zenodo.25888622) ([Record 25888622](https://zenodo.org/records/25888622)) - includes the 2-page PDF benchmark report, CSV tables, JSON snapshot, and README under CC BY 4.0.
+- **Interactive Salary Chart (Datawrapper):** [Q1 2027 Cybersecurity Median Salary by Specialty](https://datawrapper.dwcdn.net/sSWFF/2/)
+- **GitLab Mirror:** [gitlab.com/cyberjobs-cc/cyberjobs](https://gitlab.com/cyberjobs-cc/cyberjobs/-/blob/main/Q1-2027-CYBERSECURITY-SALARY-BENCHMARK.md)
+- **Telegraph Summary:** [Q1 2027 Cybersecurity Salary, Clearance & Certification Benchmark](https://telegra.ph/Q1-2027-Cybersecurity-Salary-Clearance--Certification-Benchmark-9278-Live-ATS-Roles-01-02)
