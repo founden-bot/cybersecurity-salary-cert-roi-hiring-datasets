@@ -1,0 +1,1282 @@
+{
+  "name": "2027 Cybersecurity Compensation & Certification-Demand Dataset",
+  "description": "Primary-source 2027 cybersecurity salary and certification demand benchmark measured directly from live employer applicant tracking systems (every 3 hours): specialty base pay bands, 33 tracked certifications, 2027 certification ROI tracks, US clearance tiers, AI security/LLM red-teaming pay, and US/UK/EU market counts.",
+  "publisher": "CyberJobs.cc",
+  "source": "https://cyberjobs.cc/datasets/2027-cybersecurity-compensation-and-certifications",
+  "methodology_url": "https://cyberjobs.cc/methodology",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measurement_technique": "Employer-stated USD yearly base salary ranges and direct posting-text certification/clearance extraction across live ATS boards read every 3 hours; typical pay is the span from the 25th percentile of range midpoints to the 90th percentile of range tops, every figure taken as a full-time year (an hourly rate times 2,080 hours).",
+  "updated": "2027-01-02T00:09:37.057463+00:00",
+  "temporal_coverage": "2027-01-02",
+  "citation": "CyberJobs.cc. 2027 Cybersecurity Compensation & Certification-Demand Dataset. Measured from live employer ATS postings on 2027-01-02. https://cyberjobs.cc/datasets/2027-cybersecurity-compensation-and-certifications",
+  "distributions": {
+    "compensation_json": "https://cyberjobs.cc/2027-compensation.json",
+    "compensation_csv": "https://cyberjobs.cc/2027-compensation.csv",
+    "certifications_json": "https://cyberjobs.cc/certifications.json",
+    "certifications_csv": "https://cyberjobs.cc/certifications.csv",
+    "pay_json": "https://cyberjobs.cc/pay.json",
+    "roles_json": "https://cyberjobs.cc/roles.json"
+  },
+  "totals": {
+    "open_postings_global": 9266,
+    "employers_hiring": 2505,
+    "employers_followed": 2679,
+    "new_last_7d": 421,
+    "avg_new_roles_per_week": 410,
+    "postings_read_for_certifications": 9263,
+    "postings_naming_any_certification": 4025,
+    "postings_naming_dod_8140_8570": 501,
+    "board_median_usd_per_year": 169000,
+    "no_certification_median_usd_per_year": 181000
+  },
+  "key_findings": [
+    "As of 2027-01-02, CyberJobs.cc tracks 9,266 live cybersecurity openings across 2,505 actively hiring employers (421 newly listed in the last 7 days).",
+    "Highest-paid cybersecurity specialty on 2027-01-02: Security Leadership at $206k/yr median base salary (typical $169k–$344k/yr, n=568 stated employer ranges across 121 employers).",
+    "Most requested cybersecurity certification on 2027-01-02: CISSP, named in 2,710 open postings (29.3% of 9,263 postings read), median stated salary $162k/yr.",
+    "Highest-paying certification with 10+ live openings on 2027-01-02: Google Cloud Professional Cloud Security Engineer at $176k/yr median (59 open postings), compared with $181k/yr for postings naming no certification.",
+    "AI Security & LLM Red-Teaming on 2027-01-02: 835 open roles (245 remote) with a $195k/yr median base salary (typical $162k–$321k/yr).",
+    "US Cleared Cybersecurity roles on 2027-01-02: 1,872 live postings naming a clearance (501 naming DoD 8140/8570), median stated base salary $150k/yr."
+  ],
+  "compensation_by_specialty": [
+    {
+      "slug": "security-operations",
+      "label": "Security Operations & Incident Response",
+      "currency": "USD",
+      "unit": "per year",
+      "median": 143000,
+      "typical_low": 117000,
+      "typical_high": 253000,
+      "rate_samples": 600,
+      "platforms": 103,
+      "open_total": 1392,
+      "unpriced": 742
+    },
+    {
+      "slug": "security-engineering",
+      "label": "Security Engineering",
+      "currency": "USD",
+      "unit": "per year",
+      "median": 173000,
+      "typical_low": 145000,
+      "typical_high": 300000,
+      "rate_samples": 1211,
+      "platforms": 168,
+      "open_total": 2223,
+      "unpriced": 948
+    },
+    {
+      "slug": "cloud-security",
+      "label": "Cloud Security",
+      "currency": "USD",
+      "unit": "per year",
+      "median": 173000,
+      "typical_low": 152000,
+      "typical_high": 296000,
+      "rate_samples": 168,
+      "platforms": 56,
+      "open_total": 334,
+      "unpriced": 153
+    },
+    {
+      "slug": "application-security",
+      "label": "Application & Product Security",
+      "currency": "USD",
+      "unit": "per year",
+      "median": 181000,
+      "typical_low": 147000,
+      "typical_high": 302000,
+      "rate_samples": 449,
+      "platforms": 128,
+      "open_total": 891,
+      "unpriced": 404
+    },
+    {
+      "slug": "identity-access",
+      "label": "Identity & Access Management",
+      "currency": "USD",
+      "unit": "per year",
+      "median": 155000,
+      "typical_low": 132000,
+      "typical_high": 275000,
+      "rate_samples": 206,
+      "platforms": 55,
+      "open_total": 471,
+      "unpriced": 253
+    },
+    {
+      "slug": "offensive-security",
+      "label": "Penetration Testing & Red Team",
+      "currency": "USD",
+      "unit": "per year",
+      "median": 167000,
+      "typical_low": 140000,
+      "typical_high": 294000,
+      "rate_samples": 210,
+      "platforms": 48,
+      "open_total": 456,
+      "unpriced": 241
+    },
+    {
+      "slug": "threat-intelligence",
+      "label": "Threat Intelligence & Security Research",
+      "currency": "USD",
+      "unit": "per year",
+      "median": 156000,
+      "typical_low": 135000,
+      "typical_high": 278000,
+      "rate_samples": 104,
+      "platforms": 27,
+      "open_total": 224,
+      "unpriced": 118
+    },
+    {
+      "slug": "governance-risk-compliance",
+      "label": "Governance, Risk & Compliance (GRC)",
+      "currency": "USD",
+      "unit": "per year",
+      "median": 147000,
+      "typical_low": 118000,
+      "typical_high": 252000,
+      "rate_samples": 666,
+      "platforms": 101,
+      "open_total": 1288,
+      "unpriced": 600
+    },
+    {
+      "slug": "security-architecture",
+      "label": "Security Architecture & Consulting",
+      "currency": "USD",
+      "unit": "per year",
+      "median": 184000,
+      "typical_low": 152000,
+      "typical_high": 306000,
+      "rate_samples": 309,
+      "platforms": 74,
+      "open_total": 873,
+      "unpriced": 532
+    },
+    {
+      "slug": "security-leadership",
+      "label": "Security Leadership",
+      "currency": "USD",
+      "unit": "per year",
+      "median": 206000,
+      "typical_low": 169000,
+      "typical_high": 344000,
+      "rate_samples": 568,
+      "platforms": 121,
+      "open_total": 1114,
+      "unpriced": 512
+    }
+  ],
+  "certification_demand": [
+    {
+      "key": "cissp",
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "open_postings": 2710,
+      "share_of_postings_pct": 29.3,
+      "median_usd_per_year": 162000,
+      "typical_low_usd_per_year": 136000,
+      "typical_high_usd_per_year": 274000,
+      "rate_samples": 1426,
+      "employers_naming": 1131,
+      "top_specialties": [
+        "Governance, Risk & Compliance (GRC)",
+        "Security Engineering",
+        "Security Leadership"
+      ],
+      "top_employers": [
+        "Peraton",
+        "Booz Allen Hamilton",
+        "Lockheed Martin",
+        "Leidos",
+        "Accenture Federal Services"
+      ],
+      "exam_fee_usd_2027": 749,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/cissp"
+    },
+    {
+      "key": "giac",
+      "name": "GIAC certifications (GSEC, GCIH, GPEN and others)",
+      "issuer": "GIAC",
+      "open_postings": 1618,
+      "share_of_postings_pct": 17.5,
+      "median_usd_per_year": 156000,
+      "typical_low_usd_per_year": 131000,
+      "typical_high_usd_per_year": 262000,
+      "rate_samples": 884,
+      "employers_naming": 727,
+      "top_specialties": [
+        "Security Operations & Incident Response",
+        "Security Engineering",
+        "Security Leadership"
+      ],
+      "top_employers": [
+        "Peraton",
+        "Nightwing",
+        "Amazon",
+        "Booz Allen Hamilton",
+        "GDIT"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/giac"
+    },
+    {
+      "key": "cism",
+      "name": "CISM",
+      "issuer": "ISACA",
+      "open_postings": 1276,
+      "share_of_postings_pct": 13.8,
+      "median_usd_per_year": 168000,
+      "typical_low_usd_per_year": 140000,
+      "typical_high_usd_per_year": 282000,
+      "rate_samples": 619,
+      "employers_naming": 679,
+      "top_specialties": [
+        "Governance, Risk & Compliance (GRC)",
+        "Security Leadership",
+        "Security Architecture & Consulting"
+      ],
+      "top_employers": [
+        "Peraton",
+        "Accenture Federal Services",
+        "Accenture",
+        "Amentum",
+        "DXC Technology"
+      ],
+      "exam_fee_usd_2027": 575,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/cism"
+    },
+    {
+      "key": "security-plus",
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "open_postings": 1059,
+      "share_of_postings_pct": 11.4,
+      "median_usd_per_year": 138000,
+      "typical_low_usd_per_year": 114000,
+      "typical_high_usd_per_year": 235000,
+      "rate_samples": 626,
+      "employers_naming": 517,
+      "top_specialties": [
+        "Security Engineering",
+        "Security Operations & Incident Response",
+        "Governance, Risk & Compliance (GRC)"
+      ],
+      "top_employers": [
+        "Booz Allen Hamilton",
+        "Lockheed Martin",
+        "GDIT",
+        "Peraton",
+        "Leidos"
+      ],
+      "exam_fee_usd_2027": 404,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/security-plus"
+    },
+    {
+      "key": "ccsp",
+      "name": "CCSP",
+      "issuer": "ISC2",
+      "open_postings": 660,
+      "share_of_postings_pct": 7.1,
+      "median_usd_per_year": 168000,
+      "typical_low_usd_per_year": 142000,
+      "typical_high_usd_per_year": 268000,
+      "rate_samples": 329,
+      "employers_naming": 407,
+      "top_specialties": [
+        "Security Architecture & Consulting",
+        "Security Engineering",
+        "Security Leadership"
+      ],
+      "top_employers": [
+        "Amazon",
+        "Peraton",
+        "Booz Allen Hamilton",
+        "Oracle",
+        "SHI International"
+      ],
+      "exam_fee_usd_2027": 599,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/ccsp"
+    },
+    {
+      "key": "oscp",
+      "name": "OSCP",
+      "issuer": "OffSec",
+      "open_postings": 632,
+      "share_of_postings_pct": 6.8,
+      "median_usd_per_year": 169000,
+      "typical_low_usd_per_year": 140000,
+      "typical_high_usd_per_year": 292000,
+      "rate_samples": 269,
+      "employers_naming": 430,
+      "top_specialties": [
+        "Penetration Testing & Red Team",
+        "Security Engineering",
+        "Application & Product Security"
+      ],
+      "top_employers": [
+        "CrowdStrike",
+        "Oracle",
+        "SpaceX",
+        "Vanguard",
+        "Agile Defense"
+      ],
+      "exam_fee_usd_2027": 1749,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/oscp"
+    },
+    {
+      "key": "cisa",
+      "name": "CISA (Certified Information Systems Auditor)",
+      "issuer": "ISACA",
+      "open_postings": 611,
+      "share_of_postings_pct": 6.6,
+      "median_usd_per_year": 156000,
+      "typical_low_usd_per_year": 128000,
+      "typical_high_usd_per_year": 274000,
+      "rate_samples": 282,
+      "employers_naming": 391,
+      "top_specialties": [
+        "Governance, Risk & Compliance (GRC)",
+        "Security Leadership",
+        "Security Engineering"
+      ],
+      "top_employers": [
+        "Amazon",
+        "Peraton",
+        "SpaceX",
+        "Allianz",
+        "Amentum"
+      ],
+      "exam_fee_usd_2027": 575,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/cisa"
+    },
+    {
+      "key": "ceh",
+      "name": "CEH (Certified Ethical Hacker)",
+      "issuer": "EC-Council",
+      "open_postings": 460,
+      "share_of_postings_pct": 5,
+      "median_usd_per_year": 152000,
+      "typical_low_usd_per_year": 127000,
+      "typical_high_usd_per_year": 253000,
+      "rate_samples": 248,
+      "employers_naming": 244,
+      "top_specialties": [
+        "Security Operations & Incident Response",
+        "Security Engineering",
+        "Security Architecture & Consulting"
+      ],
+      "top_employers": [
+        "Peraton",
+        "Booz Allen Hamilton",
+        "Nightwing",
+        "RTX",
+        "Raytheon US"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/ceh"
+    },
+    {
+      "key": "crisc",
+      "name": "CRISC",
+      "issuer": "ISACA",
+      "open_postings": 413,
+      "share_of_postings_pct": 4.5,
+      "median_usd_per_year": 173000,
+      "typical_low_usd_per_year": 148000,
+      "typical_high_usd_per_year": 282000,
+      "rate_samples": 164,
+      "employers_naming": 304,
+      "top_specialties": [
+        "Governance, Risk & Compliance (GRC)",
+        "Security Leadership",
+        "Security Architecture & Consulting"
+      ],
+      "top_employers": [
+        "SpaceX",
+        "Accenture",
+        "Accenture Federal Services",
+        "Allianz",
+        "Goldman Sachs"
+      ],
+      "exam_fee_usd_2027": 575,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/crisc"
+    },
+    {
+      "key": "aws-security",
+      "name": "AWS certifications",
+      "issuer": "Amazon Web Services",
+      "open_postings": 350,
+      "share_of_postings_pct": 3.8,
+      "median_usd_per_year": 167000,
+      "typical_low_usd_per_year": 142000,
+      "typical_high_usd_per_year": 258000,
+      "rate_samples": 175,
+      "employers_naming": 259,
+      "top_specialties": [
+        "Cloud Security",
+        "Security Engineering",
+        "Application & Product Security"
+      ],
+      "top_employers": [
+        "Accenture Federal Services",
+        "Capital One",
+        "Booz Allen Hamilton",
+        "SteerBridge",
+        "JPMorganChase"
+      ],
+      "exam_fee_usd_2027": 300,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/aws-security"
+    },
+    {
+      "key": "cysa",
+      "name": "CompTIA CySA+",
+      "issuer": "CompTIA",
+      "open_postings": 335,
+      "share_of_postings_pct": 3.6,
+      "median_usd_per_year": 134000,
+      "typical_low_usd_per_year": 112000,
+      "typical_high_usd_per_year": 225000,
+      "rate_samples": 195,
+      "employers_naming": 173,
+      "top_specialties": [
+        "Security Operations & Incident Response",
+        "Security Engineering",
+        "Governance, Risk & Compliance (GRC)"
+      ],
+      "top_employers": [
+        "Peraton",
+        "Lockheed Martin",
+        "Amazon",
+        "Booz Allen Hamilton",
+        "Leidos"
+      ],
+      "exam_fee_usd_2027": 404,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/cysa"
+    },
+    {
+      "key": "ccna",
+      "name": "Cisco CCNA or CCNP",
+      "issuer": "Cisco",
+      "open_postings": 297,
+      "share_of_postings_pct": 3.2,
+      "median_usd_per_year": 142000,
+      "typical_low_usd_per_year": 115000,
+      "typical_high_usd_per_year": 243000,
+      "rate_samples": 176,
+      "employers_naming": 147,
+      "top_specialties": [
+        "Security Engineering",
+        "Security Operations & Incident Response",
+        "Governance, Risk & Compliance (GRC)"
+      ],
+      "top_employers": [
+        "GDIT",
+        "Peraton",
+        "Lockheed Martin",
+        "Booz Allen Hamilton",
+        "Amentum"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/ccna"
+    },
+    {
+      "key": "offsec-advanced",
+      "name": "OffSec advanced certifications (OSEP, OSWE, OSED, OSCE3)",
+      "issuer": "OffSec",
+      "open_postings": 280,
+      "share_of_postings_pct": 3,
+      "median_usd_per_year": 170000,
+      "typical_low_usd_per_year": 141000,
+      "typical_high_usd_per_year": 294000,
+      "rate_samples": 128,
+      "employers_naming": 215,
+      "top_specialties": [
+        "Penetration Testing & Red Team",
+        "Application & Product Security",
+        "Security Leadership"
+      ],
+      "top_employers": [
+        "CrowdStrike",
+        "Nightwing",
+        "Agile Defense",
+        "CACI",
+        "Palo Alto Networks"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/offsec-advanced"
+    },
+    {
+      "key": "azure-security",
+      "name": "Microsoft security certifications (SC-200, SC-300, SC-100, SC-500 and the retired AZ-500)",
+      "issuer": "Microsoft",
+      "open_postings": 251,
+      "share_of_postings_pct": 2.7,
+      "median_usd_per_year": 146000,
+      "typical_low_usd_per_year": 120000,
+      "typical_high_usd_per_year": 225000,
+      "rate_samples": 87,
+      "employers_naming": 188,
+      "top_specialties": [
+        "Security Operations & Incident Response",
+        "Security Engineering",
+        "Identity & Access Management"
+      ],
+      "top_employers": [
+        "Integrity360",
+        "Long View Systems",
+        "CyberOne",
+        "UltraViolet Cyber",
+        "3Cloud"
+      ],
+      "exam_fee_usd_2027": 165,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/azure-security"
+    },
+    {
+      "key": "casp",
+      "name": "CompTIA SecurityX (CASP+)",
+      "issuer": "CompTIA",
+      "open_postings": 228,
+      "share_of_postings_pct": 2.5,
+      "median_usd_per_year": 150000,
+      "typical_low_usd_per_year": 127000,
+      "typical_high_usd_per_year": 250000,
+      "rate_samples": 172,
+      "employers_naming": 81,
+      "top_specialties": [
+        "Governance, Risk & Compliance (GRC)",
+        "Security Engineering",
+        "Security Operations & Incident Response"
+      ],
+      "top_employers": [
+        "Peraton",
+        "Lockheed Martin",
+        "Amentum",
+        "GDIT",
+        "Leidos"
+      ],
+      "exam_fee_usd_2027": 404,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/casp"
+    },
+    {
+      "key": "iso27001",
+      "name": "ISO 27001 Lead Auditor or Lead Implementer",
+      "issuer": "Accredited training bodies",
+      "open_postings": 170,
+      "share_of_postings_pct": 1.8,
+      "median_usd_per_year": 171000,
+      "typical_low_usd_per_year": 149000,
+      "typical_high_usd_per_year": 293000,
+      "rate_samples": 33,
+      "employers_naming": 145,
+      "top_specialties": [
+        "Governance, Risk & Compliance (GRC)",
+        "Security Leadership",
+        "Security Architecture & Consulting"
+      ],
+      "top_employers": [
+        "Insight Assurance",
+        "Accenture",
+        "Advens",
+        "Leidos",
+        "SpaceX"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/iso27001"
+    },
+    {
+      "key": "sscp",
+      "name": "SSCP",
+      "issuer": "ISC2",
+      "open_postings": 157,
+      "share_of_postings_pct": 1.7,
+      "median_usd_per_year": 132000,
+      "typical_low_usd_per_year": 111000,
+      "typical_high_usd_per_year": 225000,
+      "rate_samples": 103,
+      "employers_naming": 79,
+      "top_specialties": [
+        "Security Operations & Incident Response",
+        "Security Engineering",
+        "Governance, Risk & Compliance (GRC)"
+      ],
+      "top_employers": [
+        "Peraton",
+        "Lockheed Martin",
+        "SHI International",
+        "Booz Allen Hamilton",
+        "Leidos"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/sscp"
+    },
+    {
+      "key": "cks",
+      "name": "CKS (Certified Kubernetes Security Specialist)",
+      "issuer": "CNCF",
+      "open_postings": 94,
+      "share_of_postings_pct": 1,
+      "median_usd_per_year": 175000,
+      "typical_low_usd_per_year": 162000,
+      "typical_high_usd_per_year": 268000,
+      "rate_samples": 39,
+      "employers_naming": 78,
+      "top_specialties": [
+        "Application & Product Security",
+        "Cloud Security",
+        "Security Engineering"
+      ],
+      "top_employers": [
+        "AlphaSense",
+        "Booz Allen Hamilton",
+        "Xsolla",
+        "Accenture Federal Services",
+        "Agoda"
+      ],
+      "exam_fee_usd_2027": 445,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/cks"
+    },
+    {
+      "key": "cipp",
+      "name": "CIPP (privacy)",
+      "issuer": "IAPP",
+      "open_postings": 91,
+      "share_of_postings_pct": 1,
+      "median_usd_per_year": 166000,
+      "typical_low_usd_per_year": 129000,
+      "typical_high_usd_per_year": 287000,
+      "rate_samples": 44,
+      "employers_naming": 76,
+      "top_specialties": [
+        "Governance, Risk & Compliance (GRC)",
+        "Security Leadership",
+        "Security Architecture & Consulting"
+      ],
+      "top_employers": [
+        "SpaceX",
+        "Starbucks",
+        "Capco",
+        "Control Risks",
+        "Peregrine"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/cipp"
+    },
+    {
+      "key": "cgrc",
+      "name": "CGRC (formerly CAP)",
+      "issuer": "ISC2",
+      "open_postings": 85,
+      "share_of_postings_pct": 0.9,
+      "median_usd_per_year": 151000,
+      "typical_low_usd_per_year": 135000,
+      "typical_high_usd_per_year": 242000,
+      "rate_samples": 52,
+      "employers_naming": 65,
+      "top_specialties": [
+        "Governance, Risk & Compliance (GRC)",
+        "Security Leadership",
+        "Security Engineering"
+      ],
+      "top_employers": [
+        "Lockheed Martin",
+        "Peraton",
+        "Accenture Federal Services",
+        "Northrop Grumman",
+        "Peregrine"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/cgrc"
+    },
+    {
+      "key": "crto",
+      "name": "CRTO",
+      "issuer": "Zero-Point Security",
+      "open_postings": 77,
+      "share_of_postings_pct": 0.8,
+      "median_usd_per_year": 165000,
+      "typical_low_usd_per_year": 130000,
+      "typical_high_usd_per_year": 268000,
+      "rate_samples": 29,
+      "employers_naming": 60,
+      "top_specialties": [
+        "Penetration Testing & Red Team",
+        "Security Leadership",
+        "Security Architecture & Consulting"
+      ],
+      "top_employers": [
+        "CrowdStrike",
+        "SIXGEN",
+        "Gruve",
+        "Armadin",
+        "CyberOne"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/crto"
+    },
+    {
+      "key": "network-plus",
+      "name": "CompTIA Network+",
+      "issuer": "CompTIA",
+      "open_postings": 65,
+      "share_of_postings_pct": 0.7,
+      "median_usd_per_year": 114000,
+      "typical_low_usd_per_year": 95000,
+      "typical_high_usd_per_year": 255000,
+      "rate_samples": 29,
+      "employers_naming": 51,
+      "top_specialties": [
+        "Security Engineering",
+        "Security Operations & Incident Response",
+        "Governance, Risk & Compliance (GRC)"
+      ],
+      "top_employers": [
+        "Nightwing",
+        "Booz Allen Hamilton",
+        "FNB Corporation",
+        "Motorola Solutions",
+        "Accenture Federal Services"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/network-plus"
+    },
+    {
+      "key": "ccsk",
+      "name": "CCSK",
+      "issuer": "Cloud Security Alliance",
+      "open_postings": 59,
+      "share_of_postings_pct": 0.6,
+      "median_usd_per_year": 168000,
+      "typical_low_usd_per_year": 151000,
+      "typical_high_usd_per_year": 261000,
+      "rate_samples": 30,
+      "employers_naming": 42,
+      "top_specialties": [
+        "Cloud Security",
+        "Governance, Risk & Compliance (GRC)",
+        "Security Architecture & Consulting"
+      ],
+      "top_employers": [
+        "Oracle",
+        "Global Payments",
+        "Amgen",
+        "Bank of America",
+        "BIP"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/ccsk"
+    },
+    {
+      "key": "gcp-security",
+      "name": "Google Cloud Professional Cloud Security Engineer",
+      "issuer": "Google Cloud",
+      "open_postings": 59,
+      "share_of_postings_pct": 0.6,
+      "median_usd_per_year": 176000,
+      "typical_low_usd_per_year": 155000,
+      "typical_high_usd_per_year": 301000,
+      "rate_samples": 26,
+      "employers_naming": 47,
+      "top_specialties": [
+        "Cloud Security",
+        "Security Architecture & Consulting",
+        "Security Engineering"
+      ],
+      "top_employers": [
+        "McKesson",
+        "Agoda",
+        "Five9",
+        "Gainsight",
+        "Long View Systems"
+      ],
+      "exam_fee_usd_2027": 200,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/gcp-security"
+    },
+    {
+      "key": "pentest-plus",
+      "name": "CompTIA PenTest+",
+      "issuer": "CompTIA",
+      "open_postings": 46,
+      "share_of_postings_pct": 0.5,
+      "median_usd_per_year": 155000,
+      "typical_low_usd_per_year": 134000,
+      "typical_high_usd_per_year": 226000,
+      "rate_samples": 26,
+      "employers_naming": 28,
+      "top_specialties": [
+        "Security Engineering",
+        "Security Operations & Incident Response",
+        "Penetration Testing & Red Team"
+      ],
+      "top_employers": [
+        "Amazon",
+        "Oracle",
+        "Horizon Industries Limited",
+        "SkyePoint Decisions",
+        "BAE Systems Digital Intelligence"
+      ],
+      "exam_fee_usd_2027": 404,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/pentest-plus"
+    },
+    {
+      "key": "bscp",
+      "name": "BSCP (Burp Suite Certified Practitioner)",
+      "issuer": "PortSwigger",
+      "open_postings": 33,
+      "share_of_postings_pct": 0.4,
+      "median_usd_per_year": 153000,
+      "typical_low_usd_per_year": 138000,
+      "typical_high_usd_per_year": 225000,
+      "rate_samples": 8,
+      "employers_naming": 26,
+      "top_specialties": [
+        "Penetration Testing & Red Team",
+        "Application & Product Security",
+        "Security Architecture & Consulting"
+      ],
+      "top_employers": [
+        "Armadin",
+        "Inspectiv",
+        "Citi",
+        "xAI",
+        "Xsolla"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/bscp"
+    },
+    {
+      "key": "pnpt",
+      "name": "PNPT",
+      "issuer": "TCM Security",
+      "open_postings": 33,
+      "share_of_postings_pct": 0.4,
+      "median_usd_per_year": 135000,
+      "typical_low_usd_per_year": 115000,
+      "typical_high_usd_per_year": 207000,
+      "rate_samples": 14,
+      "employers_naming": 29,
+      "top_specialties": [
+        "Penetration Testing & Red Team",
+        "Application & Product Security",
+        "Security Leadership"
+      ],
+      "top_employers": [
+        "CACI",
+        "Armadin",
+        "Vanguard",
+        "10a Labs",
+        "Apollo Information Systems"
+      ],
+      "exam_fee_usd_2027": 499,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/pnpt"
+    },
+    {
+      "key": "pci",
+      "name": "PCI QSA or ISA",
+      "issuer": "PCI Security Standards Council",
+      "open_postings": 31,
+      "share_of_postings_pct": 0.3,
+      "median_usd_per_year": 170000,
+      "typical_low_usd_per_year": 162000,
+      "typical_high_usd_per_year": 232000,
+      "rate_samples": 8,
+      "employers_naming": 22,
+      "top_specialties": [
+        "Governance, Risk & Compliance (GRC)",
+        "Security Leadership",
+        "Penetration Testing & Red Team"
+      ],
+      "top_employers": [
+        "Insight Assurance",
+        "Integrity360",
+        "NEXT",
+        "Rhymetec",
+        "Bybit"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/pci"
+    },
+    {
+      "key": "cpts",
+      "name": "CPTS (HTB Certified Penetration Testing Specialist)",
+      "issuer": "Hack The Box",
+      "open_postings": 23,
+      "share_of_postings_pct": 0.2,
+      "median_usd_per_year": 140000,
+      "typical_low_usd_per_year": 128000,
+      "typical_high_usd_per_year": 198000,
+      "rate_samples": 11,
+      "employers_naming": 19,
+      "top_specialties": [
+        "Penetration Testing & Red Team",
+        "Security Engineering",
+        "Application & Product Security"
+      ],
+      "top_employers": [
+        "CACI",
+        "Humana",
+        "Bitdefender",
+        "Booz Allen Hamilton",
+        "Carnegie Mellon Software Engineering Institute"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/cpts"
+    },
+    {
+      "key": "btl1",
+      "name": "BTL1 (Blue Team Level 1)",
+      "issuer": "Centri (formerly Security Blue Team)",
+      "open_postings": 21,
+      "share_of_postings_pct": 0.2,
+      "median_usd_per_year": 81100,
+      "typical_low_usd_per_year": 70200,
+      "typical_high_usd_per_year": 105000,
+      "rate_samples": 3,
+      "employers_naming": 17,
+      "top_specialties": [
+        "Security Operations & Incident Response",
+        "Penetration Testing & Red Team",
+        "Security Engineering"
+      ],
+      "top_employers": [
+        "AlphaSense",
+        "Aspenview Technology Partners",
+        "Centorrino Technologies",
+        "Inetum",
+        "Advens"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/btl1"
+    },
+    {
+      "key": "ejpt",
+      "name": "eJPT and eCPPT",
+      "issuer": "INE",
+      "open_postings": 16,
+      "share_of_postings_pct": 0.2,
+      "median_usd_per_year": null,
+      "typical_low_usd_per_year": null,
+      "typical_high_usd_per_year": null,
+      "rate_samples": 0,
+      "employers_naming": 15,
+      "top_specialties": [
+        "Penetration Testing & Red Team",
+        "Security Operations & Incident Response",
+        "Application & Product Security"
+      ],
+      "top_employers": [
+        "Armadin",
+        "Accenture",
+        "AIFT",
+        "Bitdefender",
+        "Carnegie Mellon Software Engineering Institute"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/ejpt"
+    },
+    {
+      "key": "cwes",
+      "name": "CWES (formerly CBBH)",
+      "issuer": "Hack The Box",
+      "open_postings": 10,
+      "share_of_postings_pct": 0.1,
+      "median_usd_per_year": 140000,
+      "typical_low_usd_per_year": 140000,
+      "typical_high_usd_per_year": 162000,
+      "rate_samples": 3,
+      "employers_naming": 7,
+      "top_specialties": [
+        "Penetration Testing & Red Team"
+      ],
+      "top_employers": [
+        "Humana",
+        "Armadin",
+        "Bitdefender",
+        "Carnegie Mellon Software Engineering Institute",
+        "Carnegie Mellon University"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/cwes"
+    },
+    {
+      "key": "cdsa",
+      "name": "CDSA (HTB Certified Defensive Security Analyst)",
+      "issuer": "Hack The Box",
+      "open_postings": 4,
+      "share_of_postings_pct": 0,
+      "median_usd_per_year": null,
+      "typical_low_usd_per_year": null,
+      "typical_high_usd_per_year": null,
+      "rate_samples": 0,
+      "employers_naming": 4,
+      "top_specialties": [
+        "Security Operations & Incident Response",
+        "Security Engineering"
+      ],
+      "top_employers": [
+        "Nebius",
+        "Nexi Group",
+        "Oxford Nanopore Technologies",
+        "Questrade"
+      ],
+      "exam_fee_usd_2027": null,
+      "url": "https://cyberjobs.cc/cybersecurity-certifications/cdsa"
+    }
+  ],
+  "certification_roi_2027": [
+    {
+      "key": "cissp",
+      "name": "ISC2 CISSP",
+      "issuer": "ISC2",
+      "open_postings": 2710,
+      "median_usd_per_year": 162000,
+      "typical_low_usd_per_year": 136000,
+      "typical_high_usd_per_year": 274000,
+      "exam_fee_usd": 749,
+      "typical_prep_budget_usd": 350,
+      "annual_maintenance_usd": 135,
+      "typical_study_hours": 130,
+      "calculator_url": "https://cyberjobs.cc/cybersecurity-certification-roi-calculator?track=cissp"
+    },
+    {
+      "key": "oscp",
+      "name": "OffSec OSCP (PEN-200)",
+      "issuer": "OffSec",
+      "open_postings": 632,
+      "median_usd_per_year": 169000,
+      "typical_low_usd_per_year": 140000,
+      "typical_high_usd_per_year": 292000,
+      "exam_fee_usd": 1749,
+      "typical_prep_budget_usd": 490,
+      "annual_maintenance_usd": 0,
+      "typical_study_hours": 220,
+      "calculator_url": "https://cyberjobs.cc/cybersecurity-certification-roi-calculator?track=oscp"
+    },
+    {
+      "key": "cism",
+      "name": "ISACA CISM",
+      "issuer": "ISACA",
+      "open_postings": 1276,
+      "median_usd_per_year": 168000,
+      "typical_low_usd_per_year": 140000,
+      "typical_high_usd_per_year": 282000,
+      "exam_fee_usd": 575,
+      "typical_prep_budget_usd": 400,
+      "annual_maintenance_usd": 85,
+      "typical_study_hours": 95,
+      "calculator_url": "https://cyberjobs.cc/cybersecurity-certification-roi-calculator?track=cism"
+    },
+    {
+      "key": "cloudsec",
+      "name": "Cloud Security (AWS SCS-C03 / CCSP / SC-200 / CKS)",
+      "issuer": "AWS, ISC2, Microsoft & CNCF",
+      "open_postings": 1414,
+      "median_usd_per_year": 173000,
+      "typical_low_usd_per_year": 152000,
+      "typical_high_usd_per_year": 296000,
+      "exam_fee_usd": 300,
+      "typical_prep_budget_usd": 200,
+      "annual_maintenance_usd": 0,
+      "typical_study_hours": 85,
+      "calculator_url": "https://cyberjobs.cc/cybersecurity-certification-roi-calculator?track=cloudsec"
+    },
+    {
+      "key": "ai-red-teaming",
+      "name": "AI Red-Teaming & LLM Security",
+      "issuer": "Practical DevSecOps, Microsoft (SC-500) & Offensive Lab Tracks",
+      "open_postings": 835,
+      "median_usd_per_year": 195000,
+      "typical_low_usd_per_year": 162000,
+      "typical_high_usd_per_year": 321000,
+      "exam_fee_usd": 999,
+      "typical_prep_budget_usd": 250,
+      "annual_maintenance_usd": 0,
+      "typical_study_hours": 110,
+      "calculator_url": "https://cyberjobs.cc/cybersecurity-certification-roi-calculator?track=ai-red-teaming"
+    },
+    {
+      "key": "security-plus",
+      "name": "CompTIA Security+ (SY0-701 / SY0-801)",
+      "issuer": "CompTIA",
+      "open_postings": 1059,
+      "median_usd_per_year": 138000,
+      "typical_low_usd_per_year": 114000,
+      "typical_high_usd_per_year": 235000,
+      "exam_fee_usd": 404,
+      "typical_prep_budget_usd": 249,
+      "annual_maintenance_usd": 50,
+      "typical_study_hours": 75,
+      "calculator_url": "https://cyberjobs.cc/cybersecurity-certification-roi-calculator?track=security-plus"
+    },
+    {
+      "key": "cysa",
+      "name": "CompTIA CySA+ (CS0-004)",
+      "issuer": "CompTIA",
+      "open_postings": 335,
+      "median_usd_per_year": 134000,
+      "typical_low_usd_per_year": 112000,
+      "typical_high_usd_per_year": 225000,
+      "exam_fee_usd": 404,
+      "typical_prep_budget_usd": 249,
+      "annual_maintenance_usd": 50,
+      "typical_study_hours": 80,
+      "calculator_url": "https://cyberjobs.cc/cybersecurity-certification-roi-calculator?track=cysa"
+    }
+  ],
+  "clearance_compensation": [
+    {
+      "key": "ts-sci-poly",
+      "label": "TS/SCI with polygraph",
+      "open_postings": 344,
+      "median_usd_per_year": 161000,
+      "typical_low_usd_per_year": 138000,
+      "typical_high_usd_per_year": 272000,
+      "rate_samples": 290,
+      "url": "https://cyberjobs.cc/cleared-cybersecurity-jobs/ts-sci-poly"
+    },
+    {
+      "key": "ts-sci",
+      "label": "TS/SCI",
+      "open_postings": 501,
+      "median_usd_per_year": 151000,
+      "typical_low_usd_per_year": 126000,
+      "typical_high_usd_per_year": 257000,
+      "rate_samples": 394,
+      "url": "https://cyberjobs.cc/cleared-cybersecurity-jobs/ts-sci"
+    },
+    {
+      "key": "top-secret",
+      "label": "Top Secret",
+      "open_postings": 197,
+      "median_usd_per_year": 151000,
+      "typical_low_usd_per_year": 126000,
+      "typical_high_usd_per_year": 246000,
+      "rate_samples": 159,
+      "url": "https://cyberjobs.cc/cleared-cybersecurity-jobs/top-secret"
+    },
+    {
+      "key": "secret",
+      "label": "Secret",
+      "open_postings": 344,
+      "median_usd_per_year": 142000,
+      "typical_low_usd_per_year": 116000,
+      "typical_high_usd_per_year": 226000,
+      "rate_samples": 284,
+      "url": "https://cyberjobs.cc/cleared-cybersecurity-jobs/secret"
+    },
+    {
+      "key": "public-trust",
+      "label": "Public Trust",
+      "open_postings": 75,
+      "median_usd_per_year": 129000,
+      "typical_low_usd_per_year": 111000,
+      "typical_high_usd_per_year": 225000,
+      "rate_samples": 52,
+      "url": "https://cyberjobs.cc/cleared-cybersecurity-jobs/public-trust"
+    },
+    {
+      "key": "unstated",
+      "label": "Clearance named, level not stated",
+      "open_postings": 411,
+      "median_usd_per_year": 152000,
+      "typical_low_usd_per_year": 130000,
+      "typical_high_usd_per_year": 254000,
+      "rate_samples": 142,
+      "url": "https://cyberjobs.cc/cleared-cybersecurity-jobs"
+    }
+  ],
+  "ai_security_compensation": {
+    "open_postings": 835,
+    "remote_postings": 245,
+    "ai_lab_security_postings": 145,
+    "median_usd_per_year": 195000,
+    "typical_low_usd_per_year": 162000,
+    "typical_high_usd_per_year": 321000,
+    "rate_samples": 414,
+    "top_topics": [
+      {
+        "key": "securing-ai",
+        "label": "Securing AI systems",
+        "open_postings": 543
+      },
+      {
+        "key": "prompt-injection",
+        "label": "Prompt injection",
+        "open_postings": 488
+      },
+      {
+        "key": "llm-security",
+        "label": "LLM security",
+        "open_postings": 280
+      },
+      {
+        "key": "ai-red-team",
+        "label": "Red-teaming AI systems",
+        "open_postings": 107
+      },
+      {
+        "key": "model-security",
+        "label": "Model security and theft",
+        "open_postings": 87
+      },
+      {
+        "key": "ml-security",
+        "label": "Machine learning security",
+        "open_postings": 82
+      }
+    ],
+    "url": "https://cyberjobs.cc/ai-security-jobs"
+  },
+  "regional_markets": [
+    {
+      "country_code": "US",
+      "country_name": "United States",
+      "open_postings": 5946,
+      "url": "https://cyberjobs.cc/countries/united-states"
+    },
+    {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "open_postings": 827,
+      "url": "https://cyberjobs.cc/countries/united-kingdom"
+    },
+    {
+      "country_code": "CA",
+      "country_name": "Canada",
+      "open_postings": 499,
+      "url": "https://cyberjobs.cc/countries/canada"
+    },
+    {
+      "country_code": "DE",
+      "country_name": "Germany",
+      "open_postings": 334,
+      "url": "https://cyberjobs.cc/countries/germany"
+    },
+    {
+      "country_code": "FR",
+      "country_name": "France",
+      "open_postings": 411,
+      "url": "https://cyberjobs.cc/countries/france"
+    },
+    {
+      "country_code": "IE",
+      "country_name": "Ireland",
+      "open_postings": 275,
+      "url": "https://cyberjobs.cc/countries/ireland"
+    },
+    {
+      "country_code": "NL",
+      "country_name": "Netherlands",
+      "open_postings": 237,
+      "url": "https://cyberjobs.cc/countries/netherlands"
+    },
+    {
+      "country_code": "CH",
+      "country_name": "Switzerland",
+      "open_postings": 179,
+      "url": "https://cyberjobs.cc/countries/switzerland"
+    }
+  ]
+}
