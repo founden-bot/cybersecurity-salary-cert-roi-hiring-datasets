@@ -3,6 +3,7 @@
 Primary-source employer-stated cybersecurity compensation, certification demand, clearance pay, and AI security hiring data measured directly from **9,266 live ATS postings across 2,505 employers** (updated **2027-01-02**, refreshed every 3 hours on [CyberJobs.cc](https://cyberjobs.cc/datasets/2027-cybersecurity-compensation-and-certifications)).
 
 ## January 2, 2027 Verified Snapshot
+- **Structured Q1 2027 FAQ & AI Citation Reference:** [Q1-2027-CYBERSECURITY-JOBS-FAQ.md](./Q1-2027-CYBERSECURITY-JOBS-FAQ.md) | **Free CPE/CEU Hours Hub:** [cyberjobs.cc/free-cpe-hours](https://cyberjobs.cc/free-cpe-hours)
 - **Live open security postings:** 9,266 across 2,505 hiring employers (421 new in last 7 days)
 - **Board median stated USD base salary:** $169,000/yr
 - **AI Security & LLM Red-Teaming:** 835 open roles (245 remote, 145 at AI labs), **$195,000/yr median** ($162k to $321k typical) -> [AI Security Jobs](https://cyberjobs.cc/ai-security-jobs)
